@@ -1,0 +1,57 @@
+name: CHORD ARCHITECT builds
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-vst3:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure Windows x64
+        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64 -DBUILD_TESTING=ON
+      - name: Build VST3 and model tests
+        run: cmake --build build --config Release --parallel 2 --target ChordArchitect_VST3 chord-model-test
+      - name: Run model tests
+        run: ctest --test-dir build -C Release --output-on-failure
+      - name: Package complete VST3 bundle
+        shell: pwsh
+        run: |
+          $bundle = Get-Item -LiteralPath 'build/ChordArchitect_artefacts/Release/VST3/CHORD ARCHITECT.vst3'
+          $binary = Join-Path $bundle.FullName 'Contents/x86_64-win/CHORD ARCHITECT.vst3'
+          if (!(Test-Path -LiteralPath $binary -PathType Leaf)) { throw 'Expected x64 module is missing.' }
+          Compress-Archive -LiteralPath $bundle.FullName -DestinationPath 'chord-architect-windows-x64-vst3.zip'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chord-architect-windows-x64-vst3
+          path: chord-architect-windows-x64-vst3.zip
+          if-no-files-found: error
+
+  macos-au:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure universal macOS
+        run: cmake -S . -B build -G Xcode '-DCMAKE_OSX_ARCHITECTURES=arm64;x86_64' -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0 -DBUILD_TESTING=ON
+      - name: Build AU and model tests
+        run: cmake --build build --config Release --parallel 2 --target ChordArchitect_AU chord-model-test
+      - name: Run model tests
+        run: ctest --test-dir build -C Release --output-on-failure
+      - name: Package complete AU component
+        run: |
+          set -e
+          bundle='build/ChordArchitect_artefacts/Release/AU/CHORD ARCHITECT.component'
+          exe="$bundle/Contents/MacOS/CHORD ARCHITECT"
+          lipo -verify_arch arm64 x86_64 "$exe"
+          plutil -lint "$bundle/Contents/Info.plist"
+          ditto -c -k --sequesterRsrc --keepParent "$bundle" chord-architect-macos-universal-au.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chord-architect-macos-universal-au
+          path: chord-architect-macos-universal-au.zip
+          if-no-files-found: error
