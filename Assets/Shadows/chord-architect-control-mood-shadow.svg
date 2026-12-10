@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><defs><filter id="shadow" x="-35%" y="-35%" width="170%" height="185%"><feGaussianBlur stdDeviation="2.3"/></filter></defs><ellipse cx="60" cy="62" rx="52" ry="51" fill="#000" opacity=".7" filter="url(#shadow)"/></svg>
