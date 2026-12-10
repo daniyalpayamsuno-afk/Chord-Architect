@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "colors": {
+    "text": "#fff5dd",
+    "secondaryText": "#c6cbba",
+    "accent": "#c9ff00",
+    "accentHighlight": "#efff8d",
+    "accentDark": "#607700",
+    "graphite": "#171816",
+    "enamel": "#262724",
+    "glass": "#0c0e0b",
+    "selectedEdge": "#c9ff00",
+    "playing": "#fff5dd",
+    "failed": "#ffc29d",
+    "disabledText": "#a7ab99",
+    "focus": "#fbffbc"
+  },
+  "spacing": [
+    2,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24
+  ],
+  "radii": {
+    "card": 10,
+    "workflow": 8,
+    "selector": 14,
+    "frame": 22
+  },
+  "strokes": {
+    "hairline": 0.6,
+    "outline": 1.05,
+    "selection": 1.8,
+    "contour": 1.6,
+    "focus": 2
+  },
+  "typography": {
+    "family": "Arial",
+    "fallback": [
+      "Helvetica",
+      "Liberation Sans",
+      "sans-serif"
+    ],
+    "units": "logical px",
+    "roles": {
+      "brand": {
+        "size": 12.3,
+        "weight": 900,
+        "style": "italic",
+        "tracking": 1.75,
+        "lineHeight": 15,
+        "align": "left"
+      },
+      "product": {
+        "size": 33,
+        "weight": 900,
+        "style": "13° oblique transform",
+        "tracking": 0,
+        "lineHeight": 38,
+        "align": "left"
+      },
+      "chord": {
+        "size": 26,
+        "weight": 700,
+        "style": "italic",
+        "tracking": 0,
+        "lineHeight": 30,
+        "align": "left"
+      },
+      "label": {
+        "size": 12,
+        "weight": 700,
+        "style": "upright",
+        "tracking": 1.05,
+        "lineHeight": 15,
+        "align": "centered if local"
+      },
+      "value": {
+        "size": 13,
+        "weight": 700,
+        "style": "italic",
+        "tracking": 0,
+        "lineHeight": 16,
+        "align": "by control"
+      },
+      "notes": {
+        "size": 10.5,
+        "weight": 700,
+        "style": "italic",
+        "tracking": 0,
+        "lineHeight": 13,
+        "align": "left"
+      },
+      "action": {
+        "size": 11.2,
+        "weight": 700,
+        "style": "italic",
+        "tracking": 0,
+        "lineHeight": 12,
+        "align": "center"
+      },
+      "status": {
+        "size": 11.1,
+        "weight": 400,
+        "style": "italic",
+        "tracking": 0,
+        "lineHeight": 14,
+        "align": "by control"
+      }
+    }
+  },
+  "shadows": {
+    "cap": "Stationary, 2.3 px deviation, black 70%, 2 px lower bias",
+    "focus": "Crisp secondary 2 px outline without changing target bounds"
+  },
+  "metal": {
+    "finish": "Directional radial brush and small fixed concentric grooves",
+    "rotation": "Only pointer moves"
+  },
+  "optical": {
+    "ribbon": "Fixed lime laminate with glancing highlight",
+    "reflection": "9% maximum opacity and static",
+    "curveBloom": "3 px deviation on a separate low-opacity underlay"
+  },
+  "visualRules": {
+    "moodAccent": "Keep the product lime identity. An optional mood tint is secondary to the plain-language mood label.",
+    "harmonicFunction": "Use chord symbol and optional function text; distinguish intentional chromatic content with an accessible text annotation.",
+    "tension": "Solid four-point trace over beat coordinates, no audio units, with separate dashed target only when the model supplies one.",
+    "selected": "Double outline and selected semantics.",
+    "locked": "Filled closed lock with dark keyhole; unlocked uses outline with lifted shackle.",
+    "playing": "White triangle and beat line, independent of selection and lock.",
+    "export": "Pair status glyph with text. Do not indicate host drop acceptance without evidence."
+  },
+  "animation": {
+    "maxHz": 60,
+    "guiSnapshotHz": 30,
+    "stateTransitionMs": 120,
+    "overshoot": false,
+    "reducedMotion": "Disable easing and glow pulses; retain necessary playhead movement."
+  },
+  "interaction": {
+    "idle": "Base surface",
+    "hover": "Increase rim luminance; retain name",
+    "pressed": "Inset highlight or pressed Generate asset",
+    "active": "Visible pointer or pressed state",
+    "selected": "Independent double outline",
+    "disabled": "Muted contrast, accessible unavailable reason",
+    "keyboardFocused": "Outer 2 px ivory ring",
+    "automationHighlighted": "Temporary inset indicator when a supported host adapter reports a change",
+    "locked": "Filled padlock",
+    "playing": "White playhead",
+    "pendingConfiguration": "Pending badge beside configuration group with explicit action",
+    "working": "Text Working with progress only when measured",
+    "failed": "Status with retry and unchanged progression",
+    "cancelled": "Text confirms cancellation and retained progression"
+  }
+}

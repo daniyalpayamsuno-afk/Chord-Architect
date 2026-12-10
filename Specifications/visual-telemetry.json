@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "transportUnits": "Quarter-note beats in the committed progression timeline.",
+  "publication": "GUI polls immutable versioned progression snapshots. Bounded preallocated audio-to-GUI status queue carries revision and transport data. Drop stale/unmatched revisions.",
+  "realtime": "No allocation, blocking, file IO, GUI calls or model computation on the audio thread.",
+  "sources": [
+    {
+      "id": "beat",
+      "source": "host or local audition clock",
+      "type": "number|null",
+      "range": "0..totalBeats",
+      "maxHz": 60,
+      "smoothing": "Interpolate only while valid and playing. Snap on discontinuity.",
+      "destination": "playhead",
+      "idle": null
+    },
+    {
+      "id": "current_slot",
+      "source": "Scheduler interval lookup",
+      "type": "slotId|null",
+      "range": "current revision IDs",
+      "maxHz": 60,
+      "smoothing": "none",
+      "destination": "playing marker",
+      "idle": null
+    },
+    {
+      "id": "audition_state",
+      "source": "Audition or host transport adapter",
+      "type": "enum",
+      "range": [
+        "stopped",
+        "playing",
+        "unavailable"
+      ],
+      "maxHz": 60,
+      "smoothing": "none",
+      "destination": "transport label",
+      "idle": "stopped"
+    },
+    {
+      "id": "active_notes",
+      "source": "Scheduler owned note counts",
+      "type": "bounded array",
+      "range": "MIDI 0..127, channels 1..16",
+      "maxHz": 60,
+      "smoothing": "none",
+      "destination": "optional inspector note activity",
+      "idle": []
+    },
+    {
+      "id": "estimated_tension",
+      "source": "Composition model using harmony function, dissonance, chromaticism and local context",
+      "type": "number|null per slot",
+      "range": "0..1",
+      "maxHz": 30,
+      "smoothing": "curve between beat-centered points only; no estimate if unavailable",
+      "destination": "estimated harmonic tension contour",
+      "idle": "show committed progression"
+    },
+    {
+      "id": "direction_metric",
+      "source": "Voice assignment or bass notes from committed snapshot",
+      "type": "number|null per slot",
+      "range": "signed semitones",
+      "maxHz": 30,
+      "smoothing": "none",
+      "destination": "optional detail overlay",
+      "idle": "last valid revision"
+    },
+    {
+      "id": "generation",
+      "source": "Background generation job",
+      "type": "state and optional measured fraction",
+      "range": "0..1 or null",
+      "maxHz": 15,
+      "smoothing": "none",
+      "destination": "workflow status",
+      "idle": "idle"
+    }
+  ],
+  "unavailable": "Hide stale playheads, unknown estimates, and unknown note activity. Display unavailable routing explicitly. The tension heuristic is a compositional estimate, with no audio measurements."
+}

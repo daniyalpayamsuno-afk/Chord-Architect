@@ -1,0 +1,361 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CHORD ARCHITECT progression",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "engineVersion",
+    "seed",
+    "generationSettings",
+    "pendingSettings",
+    "tonalContext",
+    "timeSignature",
+    "totalBeats",
+    "slots",
+    "editing"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "engineVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seed": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{16}$"
+    },
+    "generationSettings": {
+      "$ref": "#/$defs/settings"
+    },
+    "pendingSettings": {
+      "$ref": "#/$defs/settings"
+    },
+    "tonalContext": {
+      "type": "object",
+      "required": [
+        "keyRoot",
+        "scaleMode"
+      ],
+      "properties": {
+        "keyRoot": {
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "scaleMode": {
+          "enum": [
+            "major",
+            "natural-minor",
+            "harmonic-minor",
+            "melodic-minor",
+            "dorian",
+            "phrygian",
+            "lydian",
+            "mixolydian",
+            "locrian",
+            "phrygian-dominant"
+          ]
+        }
+      }
+    },
+    "timeSignature": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        },
+        {
+          "enum": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ]
+        }
+      ],
+      "items": false,
+      "minItems": 2
+    },
+    "totalBeats": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "slots": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 16,
+      "items": {
+        "$ref": "#/$defs/slot"
+      }
+    },
+    "editing": {
+      "type": "object",
+      "required": [
+        "selectedSlotIds"
+      ],
+      "properties": {
+        "selectedSlotIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "provenance": {
+      "enum": [
+        "generated",
+        "manual",
+        "factory-fixed",
+        "user-fixed"
+      ]
+    }
+  },
+  "$defs": {
+    "settings": {
+      "type": "object",
+      "required": [
+        "mood",
+        "tension",
+        "direction",
+        "key_root",
+        "scale_mode",
+        "progression_len",
+        "complexity",
+        "voicing"
+      ],
+      "properties": {
+        "mood": {
+          "enum": [
+            "joyful",
+            "hopeful",
+            "romantic",
+            "melancholic",
+            "nostalgic",
+            "dreamy",
+            "dark",
+            "dramatic",
+            "mysterious",
+            "peaceful",
+            "energetic",
+            "suspenseful"
+          ]
+        },
+        "tension": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "direction": {
+          "enum": [
+            "resolve",
+            "ascend",
+            "descend",
+            "wander",
+            "cycle",
+            "unresolved"
+          ]
+        },
+        "key_root": {
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        "scale_mode": {
+          "enum": [
+            "major",
+            "natural-minor",
+            "harmonic-minor",
+            "melodic-minor",
+            "dorian",
+            "phrygian",
+            "lydian",
+            "mixolydian",
+            "locrian",
+            "phrygian-dominant"
+          ]
+        },
+        "progression_len": {
+          "enum": [
+            2,
+            4,
+            8,
+            16
+          ]
+        },
+        "complexity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "voicing": {
+          "enum": [
+            "close",
+            "open",
+            "smooth",
+            "wide",
+            "root-position"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "slot": {
+      "type": "object",
+      "required": [
+        "id",
+        "root",
+        "quality",
+        "extensions",
+        "symbol",
+        "notes",
+        "startBeat",
+        "durationBeats",
+        "inversion",
+        "locked"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "root": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 11
+        },
+        "quality": {
+          "type": "string",
+          "minLength": 1
+        },
+        "extensions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "symbol": {
+          "type": "string",
+          "minLength": 1
+        },
+        "functionalLabel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "spelling": {
+          "type": "string"
+        },
+        "intentionalChromatic": {
+          "type": "boolean"
+        },
+        "startBeat": {
+          "type": "number",
+          "minimum": 0
+        },
+        "durationBeats": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "inversion": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "locked": {
+          "type": "boolean"
+        },
+        "manualEdit": {
+          "type": "boolean"
+        },
+        "harmonicEstimate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "notes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/note"
+          }
+        }
+      }
+    },
+    "note": {
+      "type": "object",
+      "required": [
+        "number",
+        "channel",
+        "velocity",
+        "offsetBeats",
+        "durationBeats"
+      ],
+      "properties": {
+        "number": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 127
+        },
+        "channel": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16
+        },
+        "velocity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 127
+        },
+        "offsetBeats": {
+          "type": "number",
+          "minimum": 0
+        },
+        "durationBeats": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    }
+  },
+  "$comment": "Cross-field validation: require unique IDs, contiguous sorted slots, sum of durations equals totalBeats, supported committed slot count 2/4/8/16, note intervals within owning slot, unique same channel/note for overlapping intervals, symbol/notes consistent with the voiced chord, and selected IDs resolve to slots. Preserve all locked chord/note content and manual edits outside the regeneration scope. Migrate unknown versions explicitly; reject invalid imports without replacing current state. Engine version and seed determine reusable generation choices."
+}

@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "regions": {
+    "configuration": [
+      "clean",
+      "pending"
+    ],
+    "generation": [
+      "idle",
+      "requested",
+      "generating",
+      "completed",
+      "cancelled",
+      "failed"
+    ],
+    "editor": [
+      "idle",
+      "editing"
+    ],
+    "transport": [
+      "stopped",
+      "auditioning",
+      "unavailable"
+    ],
+    "export": [
+      "idle",
+      "exporting",
+      "completed",
+      "failed",
+      "unavailable"
+    ],
+    "slot": [
+      "selected",
+      "locked",
+      "playing"
+    ]
+  },
+  "transitions": [
+    [
+      "configuration",
+      "clean",
+      "setting changed",
+      "pending",
+      "Keep committed progression, including locks."
+    ],
+    [
+      "configuration",
+      "pending",
+      "validated generation commit",
+      "clean",
+      "Only clear if committed settings match current pending settings."
+    ],
+    [
+      "generation",
+      "idle",
+      "generate or regenerate selection",
+      "requested",
+      "Capture base revision, seed, pending settings and protected slot IDs."
+    ],
+    [
+      "generation",
+      "requested",
+      "job accepted",
+      "generating",
+      "Run on worker. Preserve audible and visible committed content."
+    ],
+    [
+      "generation",
+      "generating",
+      "valid current revision result",
+      "completed",
+      "Publish atomically as one undoable edit. Preserve locked slots."
+    ],
+    [
+      "generation",
+      "generating",
+      "cancel requested",
+      "cancelled",
+      "Suppress late result; previous progression remains."
+    ],
+    [
+      "generation",
+      "generating",
+      "invalid, revision conflict or job error",
+      "failed",
+      "Keep previous committed progression; show reason."
+    ],
+    [
+      "generation",
+      "requested",
+      "cancel requested",
+      "cancelled",
+      "Drop request before worker starts."
+    ],
+    [
+      "generation",
+      "completed|cancelled|failed",
+      "dismiss or new action",
+      "idle",
+      "Keep rollback or commit result as appropriate."
+    ],
+    [
+      "editor",
+      "idle",
+      "begin edit",
+      "editing",
+      "Capture stable slot ID. Locked slots require explicit unlock."
+    ],
+    [
+      "editor",
+      "editing",
+      "commit valid edit or cancel",
+      "idle",
+      "Commit one transaction, or roll back draft."
+    ],
+    [
+      "transport",
+      "stopped",
+      "valid play",
+      "auditioning",
+      "Schedule from committed revision."
+    ],
+    [
+      "transport",
+      "auditioning",
+      "stop or path unavailable",
+      "stopped|unavailable",
+      "Flush owned active notes."
+    ],
+    [
+      "export",
+      "idle",
+      "file export or supported drag",
+      "exporting",
+      "Freeze revision and serialize SMF on worker."
+    ],
+    [
+      "export",
+      "idle",
+      "drag unsupported",
+      "unavailable",
+      "Show Export MIDI fallback."
+    ],
+    [
+      "export",
+      "exporting",
+      "write success or error",
+      "completed|failed",
+      "No inferred host drop acceptance."
+    ]
+  ],
+  "transactions": "Store before and after revision, affected slot IDs, selection and pending settings. Reject destructive length change when it would remove a locked slot until explicitly resolved. Undo and redo create a new consistent revision.",
+  "restore": "Restore committed slots, lock and selection, seed, versioned settings and pending settings. Start stopped and idle. Do not restore an active job, held MIDI note or drag.",
+  "slotPolicy": "Selected, locked and playing are independent flags. Only the scheduler marks playing. Render all applicable glyphs without covering chord text.",
+  "progress": "Show working text if actual progress is unavailable. Reserved routing and IO failures remain explicit."
+}

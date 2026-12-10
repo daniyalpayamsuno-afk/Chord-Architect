@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "automationPolicy": "Initial integration stores generation settings in session and presets. Host automation is disabled by default until the host-specific policy is tested. If an adapter exposes settings, write pending scalar values using atomics; no host automation event generates, transposes, revoices, deletes, or exports.",
+  "binding": "Generation settings update pending configuration only. Current progression metadata, playback and export refer to the committed immutable snapshot.",
+  "parameters": [
+    {
+      "id": "mood",
+      "label": "MOOD",
+      "kind": "indexed",
+      "options": [
+        {
+          "id": "joyful",
+          "label": "Joyful"
+        },
+        {
+          "id": "hopeful",
+          "label": "Hopeful"
+        },
+        {
+          "id": "romantic",
+          "label": "Romantic"
+        },
+        {
+          "id": "melancholic",
+          "label": "Melancholic"
+        },
+        {
+          "id": "nostalgic",
+          "label": "Nostalgic"
+        },
+        {
+          "id": "dreamy",
+          "label": "Dreamy"
+        },
+        {
+          "id": "dark",
+          "label": "Dark"
+        },
+        {
+          "id": "dramatic",
+          "label": "Dramatic"
+        },
+        {
+          "id": "mysterious",
+          "label": "Mysterious"
+        },
+        {
+          "id": "peaceful",
+          "label": "Peaceful"
+        },
+        {
+          "id": "energetic",
+          "label": "Energetic"
+        },
+        {
+          "id": "suspenseful",
+          "label": "Suspenseful"
+        }
+      ],
+      "default": "melancholic",
+      "normalized": "index / (optionCount - 1); decode using nearest index",
+      "display": "option label",
+      "asset": "control-mood-cap",
+      "hostAutomatable": false,
+      "rotary": {
+        "startDegrees": -132,
+        "endDegrees": 132,
+        "detents": 12
+      }
+    },
+    {
+      "id": "tension",
+      "label": "TENSION",
+      "kind": "continuous",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 35,
+      "unit": "percent",
+      "normalized": "value / 100",
+      "display": "round(value) + %",
+      "asset": "control-tension-track",
+      "hostAutomatable": false,
+      "rotary": null
+    },
+    {
+      "id": "direction",
+      "label": "DIRECTION",
+      "kind": "indexed",
+      "options": [
+        {
+          "id": "resolve",
+          "label": "Resolve"
+        },
+        {
+          "id": "ascend",
+          "label": "Ascend"
+        },
+        {
+          "id": "descend",
+          "label": "Descend"
+        },
+        {
+          "id": "wander",
+          "label": "Wander"
+        },
+        {
+          "id": "cycle",
+          "label": "Cycle"
+        },
+        {
+          "id": "unresolved",
+          "label": "Unresolved"
+        }
+      ],
+      "default": "resolve",
+      "normalized": "index / (optionCount - 1); decode using nearest index",
+      "display": "option label",
+      "asset": "selector-housing",
+      "hostAutomatable": false,
+      "rotary": null
+    },
+    {
+      "id": "key_root",
+      "label": "KEY",
+      "kind": "indexed",
+      "options": [
+        {
+          "id": 0,
+          "label": "C"
+        },
+        {
+          "id": 1,
+          "label": "C♯"
+        },
+        {
+          "id": 2,
+          "label": "D"
+        },
+        {
+          "id": 3,
+          "label": "E♭"
+        },
+        {
+          "id": 4,
+          "label": "E"
+        },
+        {
+          "id": 5,
+          "label": "F"
+        },
+        {
+          "id": 6,
+          "label": "F♯"
+        },
+        {
+          "id": 7,
+          "label": "G"
+        },
+        {
+          "id": 8,
+          "label": "A♭"
+        },
+        {
+          "id": 9,
+          "label": "A"
+        },
+        {
+          "id": 10,
+          "label": "B♭"
+        },
+        {
+          "id": 11,
+          "label": "B"
+        }
+      ],
+      "default": 9,
+      "normalized": "index / (optionCount - 1); decode using nearest index",
+      "display": "option label",
+      "asset": "control-compact-cap",
+      "hostAutomatable": false,
+      "rotary": {
+        "startDegrees": -132,
+        "endDegrees": 132,
+        "detents": 12
+      }
+    },
+    {
+      "id": "scale_mode",
+      "label": "SCALE",
+      "kind": "indexed",
+      "options": [
+        {
+          "id": "major",
+          "label": "Major"
+        },
+        {
+          "id": "natural-minor",
+          "label": "Natural Minor"
+        },
+        {
+          "id": "harmonic-minor",
+          "label": "Harmonic Minor"
+        },
+        {
+          "id": "melodic-minor",
+          "label": "Melodic Minor"
+        },
+        {
+          "id": "dorian",
+          "label": "Dorian"
+        },
+        {
+          "id": "phrygian",
+          "label": "Phrygian"
+        },
+        {
+          "id": "lydian",
+          "label": "Lydian"
+        },
+        {
+          "id": "mixolydian",
+          "label": "Mixolydian"
+        },
+        {
+          "id": "locrian",
+          "label": "Locrian"
+        },
+        {
+          "id": "phrygian-dominant",
+          "label": "Phrygian Dominant"
+        }
+      ],
+      "default": "natural-minor",
+      "normalized": "index / (optionCount - 1); decode using nearest index",
+      "display": "option label",
+      "asset": "selector-housing",
+      "hostAutomatable": false,
+      "rotary": null
+    },
+    {
+      "id": "progression_len",
+      "label": "LENGTH",
+      "kind": "indexed",
+      "options": [
+        {
+          "id": 2,
+          "label": "2 chords"
+        },
+        {
+          "id": 4,
+          "label": "4 chords"
+        },
+        {
+          "id": 8,
+          "label": "8 chords"
+        },
+        {
+          "id": 16,
+          "label": "16 chords"
+        }
+      ],
+      "default": 4,
+      "normalized": "index / (optionCount - 1); decode using nearest index",
+      "display": "option label",
+      "asset": "control-compact-cap",
+      "hostAutomatable": false,
+      "rotary": {
+        "startDegrees": -132,
+        "endDegrees": 132,
+        "detents": 4
+      }
+    },
+    {
+      "id": "complexity",
+      "label": "COMPLEXITY",
+      "kind": "continuous",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 40,
+      "unit": "percent",
+      "normalized": "value / 100",
+      "display": "round(value) + %",
+      "asset": "control-compact-cap",
+      "hostAutomatable": false,
+      "rotary": {
+        "startDegrees": -132,
+        "endDegrees": 132,
+        "detents": null
+      }
+    },
+    {
+      "id": "voicing",
+      "label": "VOICING",
+      "kind": "indexed",
+      "options": [
+        {
+          "id": "close",
+          "label": "Close"
+        },
+        {
+          "id": "open",
+          "label": "Open"
+        },
+        {
+          "id": "smooth",
+          "label": "Smooth"
+        },
+        {
+          "id": "wide",
+          "label": "Wide"
+        },
+        {
+          "id": "root-position",
+          "label": "Root Position"
+        }
+      ],
+      "default": "smooth",
+      "normalized": "index / (optionCount - 1); decode using nearest index",
+      "display": "option label",
+      "asset": "selector-housing",
+      "hostAutomatable": false,
+      "rotary": null
+    }
+  ],
+  "modeNotes": {
+    "melodic-minor": "Use ascending or jazz pitch collection in both melodic directions.",
+    "pitchSystem": "12-tone equal temperament; spelling follows key and scale context."
+  },
+  "actions": {
+    "generate": "Generate from pending settings, preserving locked slots. Publish only a validated complete transaction.",
+    "regenerate_selected": "Regenerate exactly the selected unlocked slots, preserving all other slots.",
+    "slot_lock": "Toggle protection by stable slot ID.",
+    "slot_edit": "Edit chord, inversion, notes or duration by stable slot ID after validation. Explicit manual edit requires unlocking a locked slot.",
+    "slot_audition": "Audition the selected slot using snapshot notes.",
+    "play": "Start local audition or start consuming host transport according to routing mode.",
+    "stop": "Stop audition and flush only plugin-owned active notes.",
+    "undo": "Restore previous committed edit transaction.",
+    "redo": "Restore next committed edit transaction.",
+    "midi_drag": "Prepare a Standard MIDI File from the current snapshot before supported drag.",
+    "export_midi": "Save exact committed progression to disk.",
+    "preset_previous": "Select preceding preset while preserving committed progression until explicit generation.",
+    "preset_next": "Select next preset while preserving committed progression until explicit generation.",
+    "preset_save": "Save a user configuration and optionally its documented fixed progression."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "assetFiles": 80,
+  "svgAssets": 46,
+  "pngAssets": 34,
+  "checkedRasterReferences": 7,
+  "parsedJsonFiles": 9,
+  "layoutComponents": 30,
+  "stableParameterIds": [
+    "mood",
+    "tension",
+    "direction",
+    "key_root",
+    "scale_mode",
+    "progression_len",
+    "complexity",
+    "voicing"
+  ],
+  "sourceReference": {
+    "dimensions": [
+      1585,
+      992
+    ],
+    "sha256": "4b0c43b682b9e73e50307ab48b5a7d2b7b3d12918679f2271fa46a1a160e9401"
+  },
+  "visualStateReferences": 21,
+  "tested": [
+    "manifest SHA-256",
+    "asset dimensions",
+    "asset references and layout bounds",
+    "PNG RGBA encoding where required",
+    "shared MIDI example fixture",
+    "assembled raster dimensions"
+  ]
+}

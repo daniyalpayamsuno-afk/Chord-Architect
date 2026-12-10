@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "scheduling": {
+    "beatUnit": "quarter note",
+    "sampleOffset": "For a constant-tempo interval, round((eventBeat - blockStartBeat) * 60 * sampleRate / bpm). For tempo changes, integrate piecewise within host-provided intervals.",
+    "bounds": "Treat blocks as half-open [start,end); carry boundary events forward. Validate finite host beat and BPM.",
+    "policy": "Schedule note-offs before note-ons at an equal timestamp. Track active notes by channel and number with the owning revision. Pair every note-on with its note-off, and cap voices at 16 per slot.",
+    "discontinuity": "On stop, seek, loop wrap, route change or revision boundary, flush owned active notes before rescheduling. Chase held notes at a seek point only in a defined and tested mode.",
+    "velocity": "Use stored integer 1..127. Channel 1 default; honor stored channel 1..16. Never emit velocity-zero note-on as a musical onset."
+  },
+  "standardMidiFile": {
+    "format": 0,
+    "ppq": 960,
+    "trackCount": 1,
+    "timing": "Round absolute beat to tick; convert to delta after stable sort. Enforce duration >= one tick. At equal tick order note-offs before note-ons. Write tempo, meter and end-of-track meta at defined locations.",
+    "semantics": "Freeze the committed revision; write exact note numbers, channels, normalized timing and velocities. Configuration changes alone do not modify exports. Do not generate alternative material during export.",
+    "storage": "Serialize off the audio callback to a complete temporary file before publishing or starting drag."
+  },
+  "routing": {
+    "internalAudition": "Optional instrument path to test separately. Do not infer this capability from plugin format.",
+    "external": "VST3 instrument/MIDI-output configuration and AU MIDI effect need per-host validation.",
+    "drag": "Enable only after valid file preparation and available host/platform drag route. No claim of drop acceptance absent explicit confirmation.",
+    "fallback": "Always provide Export MIDI as explicit Save As. Surface failure without changing the progression."
+  },
+  "verification": "Planned engineering verification for Windows VST3 x64 and macOS universal AU: transport, tempo/meter, routing, drag/drop, atomic export and stuck-note cleanup under seek, loop and revision change."
+}

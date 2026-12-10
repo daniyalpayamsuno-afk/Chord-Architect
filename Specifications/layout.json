@@ -1,0 +1,1201 @@
+{
+  "version": 1,
+  "logicalCanvas": [
+    768,
+    480
+  ],
+  "aspectRatio": [
+    8,
+    5
+  ],
+  "editorSizes": {
+    "minimum": [
+      640,
+      400
+    ],
+    "default": [
+      960,
+      600
+    ],
+    "maximum": [
+      1600,
+      1000
+    ]
+  },
+  "scale": "Uniform scale to available bounds; center editor and retain aspect ratio.",
+  "graphBounds": [
+    181,
+    104,
+    574,
+    56
+  ],
+  "chordLane": {
+    "viewport": [
+      181,
+      165,
+      574,
+      103
+    ],
+    "visualGap": 4,
+    "maxVisibleCards": 4,
+    "minimumCardWidth": 140,
+    "minimumSize": "At 640×400 preserve four slots, or show up to four visible slots for 8 and 16 chords. Horizontally scroll at slot boundaries; preserve selection by stable ID.",
+    "duration": "Time axis is linear. Default span is one 4/4 bar. When durations differ, use proportional widths in the timeline and pan if the minimum card width would be violated."
+  },
+  "inspector": {
+    "anchor": "right edge of selected card clamped to workspace",
+    "maxBounds": [
+      405,
+      267,
+      350,
+      137
+    ],
+    "dismiss": "Esc or outside; preserve slot selection"
+  },
+  "components": [
+    {
+      "id": "mood",
+      "role": "rotary",
+      "parameterOrActionId": "mood",
+      "rectangle": [
+        31,
+        136,
+        128,
+        128
+      ],
+      "zIndex": 30,
+      "pivot": [
+        95,
+        200
+      ],
+      "angleRange": [
+        -132,
+        132
+      ],
+      "detents": 12,
+      "sliderEndpoints": null,
+      "hitArea": [
+        31,
+        136,
+        128,
+        128
+      ],
+      "labelRectangle": [
+        69,
+        76,
+        56,
+        16
+      ],
+      "valueRectangle": [
+        34,
+        98,
+        130,
+        26
+      ],
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Controls/Mood/chord-architect-control-mood-cap.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "mood",
+      "tooltip": "Choose the emotional character used for subsequent generation",
+      "valueFormatting": "indexed mood label"
+    },
+    {
+      "id": "key_root",
+      "role": "rotary",
+      "parameterOrActionId": "key_root",
+      "rectangle": [
+        201.5,
+        304.5,
+        73,
+        73
+      ],
+      "zIndex": 30,
+      "pivot": [
+        238,
+        341
+      ],
+      "angleRange": [
+        -132,
+        132
+      ],
+      "detents": 12,
+      "sliderEndpoints": null,
+      "hitArea": [
+        201.5,
+        304.5,
+        73,
+        73
+      ],
+      "labelRectangle": [
+        219,
+        290,
+        38,
+        15
+      ],
+      "valueRectangle": [
+        217,
+        369,
+        42,
+        18
+      ],
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Controls/Shared/chord-architect-control-compact-cap.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "key root",
+      "tooltip": "key root",
+      "valueFormatting": "context-aware pitch-class name"
+    },
+    {
+      "id": "progression_len",
+      "role": "rotary",
+      "parameterOrActionId": "progression_len",
+      "rectangle": [
+        445.5,
+        304.5,
+        73,
+        73
+      ],
+      "zIndex": 30,
+      "pivot": [
+        482,
+        341
+      ],
+      "angleRange": [
+        -132,
+        132
+      ],
+      "detents": 4,
+      "sliderEndpoints": null,
+      "hitArea": [
+        445.5,
+        304.5,
+        73,
+        73
+      ],
+      "labelRectangle": [
+        442,
+        290,
+        80,
+        15
+      ],
+      "valueRectangle": [
+        438,
+        369,
+        88,
+        18
+      ],
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Controls/Shared/chord-architect-control-compact-cap.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "progression len",
+      "tooltip": "progression len",
+      "valueFormatting": "integer + chords"
+    },
+    {
+      "id": "complexity",
+      "role": "rotary",
+      "parameterOrActionId": "complexity",
+      "rectangle": [
+        549.5,
+        304.5,
+        73,
+        73
+      ],
+      "zIndex": 30,
+      "pivot": [
+        586,
+        341
+      ],
+      "angleRange": [
+        -132,
+        132
+      ],
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        549.5,
+        304.5,
+        73,
+        73
+      ],
+      "labelRectangle": [
+        533,
+        290,
+        108,
+        15
+      ],
+      "valueRectangle": [
+        562,
+        369,
+        55,
+        18
+      ],
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Controls/Shared/chord-architect-control-compact-cap.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "complexity",
+      "tooltip": "complexity",
+      "valueFormatting": "integer percent"
+    },
+    {
+      "id": "panel",
+      "role": "static artwork",
+      "parameterOrActionId": "panel",
+      "rectangle": [
+        0,
+        0,
+        768,
+        480
+      ],
+      "zIndex": 0,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        0,
+        0,
+        768,
+        480
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Backgrounds/chord-architect-bg-panel-clean.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": false,
+      "animated": false,
+      "accessibilityLabel": "panel",
+      "tooltip": "panel",
+      "valueFormatting": null
+    },
+    {
+      "id": "brand",
+      "role": "branding",
+      "parameterOrActionId": "brand",
+      "rectangle": [
+        22,
+        8,
+        180,
+        15
+      ],
+      "zIndex": 5,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        22,
+        8,
+        180,
+        15
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Branding/chord-architect-logo-brand.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": false,
+      "animated": false,
+      "accessibilityLabel": "brand",
+      "tooltip": "brand",
+      "valueFormatting": null
+    },
+    {
+      "id": "product",
+      "role": "branding",
+      "parameterOrActionId": "product",
+      "rectangle": [
+        29,
+        22,
+        380,
+        34
+      ],
+      "zIndex": 5,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        29,
+        22,
+        380,
+        34
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Branding/chord-architect-logo-product.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": false,
+      "animated": false,
+      "accessibilityLabel": "product",
+      "tooltip": "product",
+      "valueFormatting": null
+    },
+    {
+      "id": "preset",
+      "role": "closed preset picker",
+      "parameterOrActionId": "preset",
+      "rectangle": [
+        521,
+        28,
+        235,
+        32
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        521,
+        28,
+        235,
+        32
+      ],
+      "labelRectangle": null,
+      "valueRectangle": [
+        551,
+        32,
+        151,
+        23
+      ],
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Controls/Shared/chord-architect-selector-housing.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "preset",
+      "tooltip": "preset",
+      "valueFormatting": null
+    },
+    {
+      "id": "preset_previous",
+      "role": "previous preset",
+      "parameterOrActionId": "preset_previous",
+      "rectangle": [
+        524,
+        31,
+        26,
+        26
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        524,
+        31,
+        26,
+        26
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-preset-previous.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "preset previous",
+      "tooltip": "preset previous",
+      "valueFormatting": null
+    },
+    {
+      "id": "preset_next",
+      "role": "next preset",
+      "parameterOrActionId": "preset_next",
+      "rectangle": [
+        725,
+        31,
+        28,
+        26
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        725,
+        31,
+        28,
+        26
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-preset-next.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "preset next",
+      "tooltip": "preset next",
+      "valueFormatting": null
+    },
+    {
+      "id": "preset_save",
+      "role": "save user preset",
+      "parameterOrActionId": "preset_save",
+      "rectangle": [
+        532,
+        93,
+        207,
+        30
+      ],
+      "zIndex": 65,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        532,
+        93,
+        207,
+        30
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-preset-save.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "preset save",
+      "tooltip": "preset save",
+      "valueFormatting": null
+    },
+    {
+      "id": "tension",
+      "role": "continuous fader",
+      "parameterOrActionId": "tension",
+      "rectangle": [
+        20,
+        296,
+        150,
+        22
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": [
+        [
+          27,
+          306
+        ],
+        [
+          162,
+          306
+        ]
+      ],
+      "hitArea": [
+        20,
+        296,
+        150,
+        22
+      ],
+      "labelRectangle": [
+        25,
+        273,
+        85,
+        16
+      ],
+      "valueRectangle": [
+        125,
+        273,
+        31,
+        16
+      ],
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Controls/Tension/chord-architect-control-tension-track.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "tension",
+      "tooltip": "tension",
+      "valueFormatting": "integer percent"
+    },
+    {
+      "id": "direction",
+      "role": "indexed selector",
+      "parameterOrActionId": "direction",
+      "rectangle": [
+        23,
+        351,
+        148,
+        34
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        23,
+        351,
+        148,
+        34
+      ],
+      "labelRectangle": [
+        25,
+        329,
+        88,
+        17
+      ],
+      "valueRectangle": [
+        113,
+        329,
+        45,
+        17
+      ],
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Controls/Shared/chord-architect-selector-housing.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "direction",
+      "tooltip": "direction",
+      "valueFormatting": "option display label"
+    },
+    {
+      "id": "scale_mode",
+      "role": "indexed selector",
+      "parameterOrActionId": "scale_mode",
+      "rectangle": [
+        295,
+        326,
+        125,
+        30
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        295,
+        326,
+        125,
+        30
+      ],
+      "labelRectangle": [
+        310,
+        290,
+        95,
+        16
+      ],
+      "valueRectangle": [
+        302,
+        328,
+        98,
+        26
+      ],
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Controls/Shared/chord-architect-selector-housing.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "scale mode",
+      "tooltip": "scale mode",
+      "valueFormatting": null
+    },
+    {
+      "id": "voicing",
+      "role": "indexed selector",
+      "parameterOrActionId": "voicing",
+      "rectangle": [
+        646,
+        326,
+        110,
+        30
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        646,
+        326,
+        110,
+        30
+      ],
+      "labelRectangle": [
+        653,
+        290,
+        93,
+        16
+      ],
+      "valueRectangle": [
+        654,
+        328,
+        83,
+        26
+      ],
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Controls/Shared/chord-architect-selector-housing.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "voicing",
+      "tooltip": "voicing",
+      "valueFormatting": null
+    },
+    {
+      "id": "tension_graph",
+      "role": "read-only estimated harmonic contour",
+      "parameterOrActionId": "tension_graph",
+      "rectangle": [
+        181,
+        104,
+        574,
+        56
+      ],
+      "zIndex": 10,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        181,
+        104,
+        574,
+        56
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": null,
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": false,
+      "animated": true,
+      "accessibilityLabel": "tension graph",
+      "tooltip": "tension graph",
+      "valueFormatting": null
+    },
+    {
+      "id": "chord_lane",
+      "role": "scrollable timed chord slots",
+      "parameterOrActionId": "chord_lane",
+      "rectangle": [
+        181,
+        165,
+        574,
+        103
+      ],
+      "zIndex": 20,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        181,
+        165,
+        574,
+        103
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Chord-Cards/chord-architect-card-frame.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "chord lane",
+      "tooltip": "chord lane",
+      "valueFormatting": null
+    },
+    {
+      "id": "slot_card",
+      "role": "repeated chord slot",
+      "parameterOrActionId": "slot_card",
+      "rectangle": [
+        181,
+        165,
+        140.5,
+        103
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        181,
+        165,
+        140.5,
+        103
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Chord-Cards/chord-architect-card-frame.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {
+        "selected": "Assets/Chord-Cards/chord-architect-card-selection-overlay.svg"
+      },
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "slot card",
+      "tooltip": "slot card",
+      "valueFormatting": null
+    },
+    {
+      "id": "slot_lock",
+      "role": "toggle slot protection",
+      "parameterOrActionId": "slot_lock",
+      "rectangle": [
+        294,
+        231,
+        20,
+        20
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        294,
+        231,
+        20,
+        20
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-lock.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {
+        "unlocked": "Assets/Icons/chord-architect-icon-unlock.svg"
+      },
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "slot lock",
+      "tooltip": "Protect the chord from generation and destructive length changes",
+      "valueFormatting": null
+    },
+    {
+      "id": "slot_duration",
+      "role": "edit slot duration",
+      "parameterOrActionId": "slot_duration",
+      "rectangle": [
+        192,
+        221,
+        94,
+        18
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        192,
+        221,
+        94,
+        18
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-duration-handle.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "slot duration",
+      "tooltip": "slot duration",
+      "valueFormatting": null
+    },
+    {
+      "id": "slot_inspector",
+      "role": "anchored chord editor",
+      "parameterOrActionId": "slot_inspector",
+      "rectangle": [
+        405,
+        267,
+        350,
+        137
+      ],
+      "zIndex": 65,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        405,
+        267,
+        350,
+        137
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Inspectors/chord-architect-inspector-frame.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "slot inspector",
+      "tooltip": "slot inspector",
+      "valueFormatting": null
+    },
+    {
+      "id": "playhead",
+      "role": "actual playback position",
+      "parameterOrActionId": "playhead",
+      "rectangle": [
+        181,
+        156,
+        574,
+        112
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        181,
+        156,
+        574,
+        112
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-playhead.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": false,
+      "animated": true,
+      "accessibilityLabel": "playhead",
+      "tooltip": "playhead",
+      "valueFormatting": null
+    },
+    {
+      "id": "play",
+      "role": "workflow action",
+      "parameterOrActionId": "play",
+      "rectangle": [
+        20,
+        415,
+        42,
+        42
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        20,
+        415,
+        42,
+        42
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-play.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "play",
+      "tooltip": "play",
+      "valueFormatting": null
+    },
+    {
+      "id": "stop",
+      "role": "workflow action",
+      "parameterOrActionId": "stop",
+      "rectangle": [
+        115,
+        415,
+        42,
+        42
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        115,
+        415,
+        42,
+        42
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-stop.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "stop",
+      "tooltip": "stop",
+      "valueFormatting": null
+    },
+    {
+      "id": "undo",
+      "role": "workflow action",
+      "parameterOrActionId": "undo",
+      "rectangle": [
+        173,
+        415,
+        38,
+        42
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        173,
+        415,
+        38,
+        42
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-undo.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "undo",
+      "tooltip": "undo",
+      "valueFormatting": null
+    },
+    {
+      "id": "redo",
+      "role": "workflow action",
+      "parameterOrActionId": "redo",
+      "rectangle": [
+        215,
+        415,
+        38,
+        42
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        215,
+        415,
+        38,
+        42
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-redo.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "redo",
+      "tooltip": "redo",
+      "valueFormatting": null
+    },
+    {
+      "id": "generate",
+      "role": "workflow action",
+      "parameterOrActionId": "generate",
+      "rectangle": [
+        267,
+        415,
+        124,
+        42
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        267,
+        415,
+        124,
+        42
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Buttons/chord-architect-button-generate-idle.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {
+        "pressed": "Assets/Buttons/chord-architect-button-generate-pressed.svg"
+      },
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "generate",
+      "tooltip": "generate",
+      "valueFormatting": null
+    },
+    {
+      "id": "regenerate_selected",
+      "role": "workflow action",
+      "parameterOrActionId": "regenerate_selected",
+      "rectangle": [
+        399,
+        415,
+        113,
+        42
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        399,
+        415,
+        113,
+        42
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Buttons/chord-architect-button-secondary.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "regenerate selected",
+      "tooltip": "Replace selected unlocked slots while preserving adjacent slots",
+      "valueFormatting": null
+    },
+    {
+      "id": "midi_drag",
+      "role": "workflow action",
+      "parameterOrActionId": "midi_drag",
+      "rectangle": [
+        525,
+        415,
+        101,
+        42
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        525,
+        415,
+        101,
+        42
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-midi-drag.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "midi drag",
+      "tooltip": "Drag the current progression as MIDI when supported by the host",
+      "valueFormatting": null
+    },
+    {
+      "id": "export_midi",
+      "role": "workflow action",
+      "parameterOrActionId": "export_midi",
+      "rectangle": [
+        634,
+        415,
+        121,
+        42
+      ],
+      "zIndex": 30,
+      "pivot": null,
+      "angleRange": null,
+      "detents": null,
+      "sliderEndpoints": null,
+      "hitArea": [
+        634,
+        415,
+        121,
+        42
+      ],
+      "labelRectangle": null,
+      "valueRectangle": null,
+      "fontRole": "label",
+      "colorRole": "text",
+      "assetFilename": "Assets/Icons/chord-architect-icon-midi-export.svg",
+      "scalingMode": "proportional",
+      "stateAssets": {},
+      "interactive": true,
+      "animated": false,
+      "accessibilityLabel": "export midi",
+      "tooltip": "Save the current progression as a Standard MIDI File",
+      "valueFormatting": null
+    }
+  ]
+}

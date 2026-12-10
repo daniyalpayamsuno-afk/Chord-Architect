@@ -1,0 +1,1788 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "material-carbon",
+      "filename": "Assets/Materials/chord-architect-material-carbon.svg",
+      "role": "material-carbon",
+      "format": "svg",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": false,
+      "componentId": null,
+      "sha256": "4a5d50bdd4ebcbdebfd31db643188f85893cab0eaa0edf8d40189aa7b9f41c48",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Satin black carbon composite, fine randomized grain",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "overlay-ribbon",
+      "filename": "Assets/Overlays/chord-architect-overlay-ribbon.svg",
+      "role": "overlay-ribbon",
+      "format": "svg",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "a9cdfe7b75b94961e0888180746bbedfc373b60b53fdc242889bf64829c540f1",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Fixed tapered acid-lime laminate and glancing edge reflection",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "display-recess",
+      "filename": "Assets/Displays/chord-architect-display-recess.svg",
+      "role": "display-recess",
+      "format": "svg",
+      "logicalSize": [
+        598,
+        217
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "8500a6d464eb3dc55cc2fa3f05b84c9d383be0f2d362f5459faba51168803031",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Recessed low-reflection smoked optical glass and machined edge",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "overlay-optical-glass",
+      "filename": "Assets/Overlays/chord-architect-overlay-optical-glass.svg",
+      "role": "overlay-optical-glass",
+      "format": "svg",
+      "logicalSize": [
+        598,
+        217
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "82ff18c516dff7797f3d64bc29d6879b61563a088586762624d12d4dfead91be",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Optional fixed low-opacity reflection for the tension display",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "bg-panel-clean",
+      "filename": "Assets/Backgrounds/chord-architect-bg-panel-clean.svg",
+      "role": "bg-panel-clean",
+      "format": "svg",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "panel",
+      "sha256": "891261685d4d6635b80dd953ad0d042359f184a31df5b6ed198d3149571e95db",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Composite static artwork. Contains no dynamic labels, controls, graph, or cards.",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-mood-cap",
+      "filename": "Assets/Controls/Mood/chord-architect-control-mood-cap.svg",
+      "role": "control-mood-cap",
+      "format": "svg",
+      "logicalSize": [
+        104,
+        104
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "mood",
+      "sha256": "1b662067466e4b8764c101c2d7b505de14faabdc7dea8113574ee7d576605c34",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Stationary anisotropic spun metal face with concentric machining",
+      "pivot": [
+        52,
+        52
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-mood-socket",
+      "filename": "Assets/Controls/Mood/chord-architect-control-mood-socket.svg",
+      "role": "control-mood-socket",
+      "format": "svg",
+      "logicalSize": [
+        128,
+        128
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "c09937bef896fe611e5c27ea1913eae50f68c7f8e84e8051d59abf306fc47b27",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Recessed black machined socket with fixed lower bevel",
+      "pivot": [
+        64,
+        64
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-mood-shadow",
+      "filename": "Assets/Shadows/chord-architect-control-mood-shadow.svg",
+      "role": "control-mood-shadow",
+      "format": "svg",
+      "logicalSize": [
+        120,
+        120
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "b75385a96139f3441ee7ff48ff63872f1c71d4f0ccc7a6e976788722061154d6",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Fixed oval contact shadow; draw before the cap",
+      "pivot": [
+        60,
+        60
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Composite behind moving asset, retain fixed orientation."
+    },
+    {
+      "id": "control-mood-pointer",
+      "filename": "Assets/Controls/Mood/chord-architect-control-mood-pointer.svg",
+      "role": "control-mood-pointer",
+      "format": "svg",
+      "logicalSize": [
+        104,
+        104
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "03b8d603e931091031f9c45882effe06a1c478e04afd8f56fbb6b490c271565f",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Acid-lime illuminated index. Rotate this layer alone.",
+      "pivot": [
+        52,
+        52
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Rotate only this asset around pivot; leave the cap and lighting fixed."
+    },
+    {
+      "id": "control-compact-cap",
+      "filename": "Assets/Controls/Shared/chord-architect-control-compact-cap.svg",
+      "role": "control-compact-cap",
+      "format": "svg",
+      "logicalSize": [
+        49,
+        49
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "key_root",
+      "sha256": "152612b25692040bccc252b79d237634867232001fa044427e71002963244140",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Stationary anisotropic spun metal face with concentric machining",
+      "pivot": [
+        24.5,
+        24.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-compact-socket",
+      "filename": "Assets/Controls/Shared/chord-architect-control-compact-socket.svg",
+      "role": "control-compact-socket",
+      "format": "svg",
+      "logicalSize": [
+        73,
+        73
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "9ac69097131212e86803acfe22d8ae208280567834540e6a1482c189ae5bd7fe",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Recessed black machined socket with fixed lower bevel",
+      "pivot": [
+        36.5,
+        36.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-compact-shadow",
+      "filename": "Assets/Shadows/chord-architect-control-compact-shadow.svg",
+      "role": "control-compact-shadow",
+      "format": "svg",
+      "logicalSize": [
+        65,
+        65
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "43b5c17c559e1082945450a3f4b0a03afe4425652d49fa5a37878be121668d87",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Fixed oval contact shadow; draw before the cap",
+      "pivot": [
+        32.5,
+        32.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Composite behind moving asset, retain fixed orientation."
+    },
+    {
+      "id": "control-compact-pointer",
+      "filename": "Assets/Controls/Shared/chord-architect-control-compact-pointer.svg",
+      "role": "control-compact-pointer",
+      "format": "svg",
+      "logicalSize": [
+        49,
+        49
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "87f9810ad3967d427304520c6fe6132183586bfbde6e8c1b84d13d7ba3152dee",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Acid-lime illuminated index. Rotate this layer alone.",
+      "pivot": [
+        24.5,
+        24.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Rotate only this asset around pivot; leave the cap and lighting fixed."
+    },
+    {
+      "id": "selector-housing",
+      "filename": "Assets/Controls/Shared/chord-architect-selector-housing.svg",
+      "role": "selector-housing",
+      "format": "svg",
+      "logicalSize": [
+        134,
+        30
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "preset",
+      "sha256": "bcc6d7801b53fb6ddef161d4c4fb7630c84da7e286436038d2bc11e5a0252c5b",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Layered satin black bezel and recessed face",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "button-secondary",
+      "filename": "Assets/Buttons/chord-architect-button-secondary.svg",
+      "role": "button-secondary",
+      "format": "svg",
+      "logicalSize": [
+        116,
+        37
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "regenerate_selected",
+      "sha256": "6bfce802020c2203cb15f8661ffdf848c9c0e1aeba93bf24936427ac1b7f4b0c",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Layered satin black bezel and recessed face",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "button-generate-idle",
+      "filename": "Assets/Buttons/chord-architect-button-generate-idle.svg",
+      "role": "button-generate-idle",
+      "format": "svg",
+      "logicalSize": [
+        125,
+        42
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "generate",
+      "sha256": "e05bd23ee939a2f88a2135ee3e84aba7b1b6576131a0e706dc1ba1920b97dc76",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Machined backlit lime keycap",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "button-generate-pressed",
+      "filename": "Assets/Buttons/chord-architect-button-generate-pressed.svg",
+      "role": "button-generate-pressed",
+      "format": "svg",
+      "logicalSize": [
+        125,
+        42
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "caf7f3e5665712561f8d76e26668af5283b10a466dbf39f775468005011c492f",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Machined backlit lime keycap",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "card-frame",
+      "filename": "Assets/Chord-Cards/chord-architect-card-frame.svg",
+      "role": "card-frame",
+      "format": "svg",
+      "logicalSize": [
+        142,
+        103
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "chord_lane",
+      "sha256": "f01ca99dd4a1c86fb9c737f1b21e7f57318488242abf731ec4b1223a43d7a3e2",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Layered satin black bezel and recessed face",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "inspector-frame",
+      "filename": "Assets/Inspectors/chord-architect-inspector-frame.svg",
+      "role": "inspector-frame",
+      "format": "svg",
+      "logicalSize": [
+        350,
+        142
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "slot_inspector",
+      "sha256": "4e7708bca141f73fc99619972e5779c5f3c2a91531ba5989795c64dd80b93cfc",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Layered satin black bezel and recessed face",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "card-selection-overlay",
+      "filename": "Assets/Chord-Cards/chord-architect-card-selection-overlay.svg",
+      "role": "card-selection-overlay",
+      "format": "svg",
+      "logicalSize": [
+        142,
+        103
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "4171be4009ba48ae2c79c21ae2c6bc4ace6cf935ee9bd544cca1f6982291740a",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Two crisp outlines, independent of lock and playback",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-tension-track",
+      "filename": "Assets/Controls/Tension/chord-architect-control-tension-track.svg",
+      "role": "control-tension-track",
+      "format": "svg",
+      "logicalSize": [
+        150,
+        21
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "tension",
+      "sha256": "31888220a085958c2780eb22b5603d63d83ee7a8ee4c47754130a00520b8b38b",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Recessed black horizontal fader groove",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-tension-cap",
+      "filename": "Assets/Controls/Tension/chord-architect-control-tension-cap.svg",
+      "role": "control-tension-cap",
+      "format": "svg",
+      "logicalSize": [
+        23,
+        23
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "b430d5c031a69353f0d9686632458441329d81080c3356817219eb9eb5af8e19",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Fixed-light cast metal fader handle",
+      "pivot": [
+        11.5,
+        11.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-lock",
+      "filename": "Assets/Icons/chord-architect-icon-lock.svg",
+      "role": "icon-lock",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "slot_lock",
+      "sha256": "cf411f2f30b74c4f73a8e8ece2494231666cd71c045c4ce06a550b78b16365df",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-unlock",
+      "filename": "Assets/Icons/chord-architect-icon-unlock.svg",
+      "role": "icon-unlock",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "1b47ccc66c5292225fb717684c04dc6e5f5742640a600f19e16ff2824bbd6496",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-play",
+      "filename": "Assets/Icons/chord-architect-icon-play.svg",
+      "role": "icon-play",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "play",
+      "sha256": "7fdfeb117c44a5fb6758145cea571b8d1a8e3fd460862b368b6e10acaf44dd44",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-stop",
+      "filename": "Assets/Icons/chord-architect-icon-stop.svg",
+      "role": "icon-stop",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "stop",
+      "sha256": "91771e6753e22df5aed7f454e0583369db60b23486bf5af63cda13e596c2a3df",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-undo",
+      "filename": "Assets/Icons/chord-architect-icon-undo.svg",
+      "role": "icon-undo",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "undo",
+      "sha256": "268a399950e10556e151de184fe8497ce345f8dd9e328b3572548fd4e74bb74a",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-redo",
+      "filename": "Assets/Icons/chord-architect-icon-redo.svg",
+      "role": "icon-redo",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "redo",
+      "sha256": "f2868d7db1226dd402c26795ff2ca22ab12e4201121beda4ddbdd443f3aab05c",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-preset-previous",
+      "filename": "Assets/Icons/chord-architect-icon-preset-previous.svg",
+      "role": "icon-preset-previous",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "preset_previous",
+      "sha256": "515edd15af738085e986c0a240f03ff5676012126dcfa2a316a70d34dcf94211",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-preset-next",
+      "filename": "Assets/Icons/chord-architect-icon-preset-next.svg",
+      "role": "icon-preset-next",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "preset_next",
+      "sha256": "6dc0ec3403ff0cac7e52e9f99c0aa51ef60c82aef2ddcf6be4ba72fe2645a2c8",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-preset-dropdown",
+      "filename": "Assets/Icons/chord-architect-icon-preset-dropdown.svg",
+      "role": "icon-preset-dropdown",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "936dc0e8ec0b4027eea122b40914c1ae349a1beef0fd5feca91fae142fa52ae6",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-preset-save",
+      "filename": "Assets/Icons/chord-architect-icon-preset-save.svg",
+      "role": "icon-preset-save",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "preset_save",
+      "sha256": "dc277f66e6b01545c5fef210d83945f214890dcd31b2acb3fe6fb95e997dd5e8",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-midi-drag",
+      "filename": "Assets/Icons/chord-architect-icon-midi-drag.svg",
+      "role": "icon-midi-drag",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "midi_drag",
+      "sha256": "bab5d8a5b78b4fc3d34446941d7700e882290b2feece1fe15f29bd1373c69870",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-midi-export",
+      "filename": "Assets/Icons/chord-architect-icon-midi-export.svg",
+      "role": "icon-midi-export",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "export_midi",
+      "sha256": "283fc5e2662faf25a6a67583bc182d3659434799549f0be2630f9cea40bafb0a",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-duration-handle",
+      "filename": "Assets/Icons/chord-architect-icon-duration-handle.svg",
+      "role": "icon-duration-handle",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "slot_duration",
+      "sha256": "cc27e8269127771695ad78f4320d009e19158e703ca606176c96484d63e3e892",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-playhead",
+      "filename": "Assets/Icons/chord-architect-icon-playhead.svg",
+      "role": "icon-playhead",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "playhead",
+      "sha256": "d39a4ba6abf4d7f77b64541a2ce6b44f4531f955a27635ea2d067f4774f5a221",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-drag-valid",
+      "filename": "Assets/Icons/chord-architect-icon-drag-valid.svg",
+      "role": "icon-drag-valid",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "77c8f14693e9ec9815db0f9a99cd7bd2d11fbbae2cb628d283c6adc0a3e8c1e1",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-drag-unavailable",
+      "filename": "Assets/Icons/chord-architect-icon-drag-unavailable.svg",
+      "role": "icon-drag-unavailable",
+      "format": "svg",
+      "logicalSize": [
+        24,
+        24
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "50809575e9b08058ba5f37ad06c2dec861d36d2a6606790f67f876abe0658884",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original semantic vector glyph",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-direction-resolve",
+      "filename": "Assets/Icons/chord-architect-icon-direction-resolve.svg",
+      "role": "icon-direction-resolve",
+      "format": "svg",
+      "logicalSize": [
+        100,
+        26
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "98ffafc1b3093d766b5fc41ceae99d3f84a69edeee75c10d5e740706a6cfbacc",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Contour symbol for harmonic movement strategy",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-direction-ascend",
+      "filename": "Assets/Icons/chord-architect-icon-direction-ascend.svg",
+      "role": "icon-direction-ascend",
+      "format": "svg",
+      "logicalSize": [
+        100,
+        26
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "fd610ea2dbf5b83abb5e4482aaa66bc07dd5fbe2878a591ccdc524c80630d331",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Contour symbol for harmonic movement strategy",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-direction-descend",
+      "filename": "Assets/Icons/chord-architect-icon-direction-descend.svg",
+      "role": "icon-direction-descend",
+      "format": "svg",
+      "logicalSize": [
+        100,
+        26
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "900a156c4caa1a75cf3eb399b8e2075bb819908b15f1fdaa1386e6499a8036b2",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Contour symbol for harmonic movement strategy",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-direction-wander",
+      "filename": "Assets/Icons/chord-architect-icon-direction-wander.svg",
+      "role": "icon-direction-wander",
+      "format": "svg",
+      "logicalSize": [
+        100,
+        26
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "87ef3fbc946cb503ad514c3943b71226147dbd4c4f0c0acd6b07639e5e5e0fd6",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Contour symbol for harmonic movement strategy",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-direction-cycle",
+      "filename": "Assets/Icons/chord-architect-icon-direction-cycle.svg",
+      "role": "icon-direction-cycle",
+      "format": "svg",
+      "logicalSize": [
+        100,
+        26
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "d8d7f465a8b5baf2dad53a806b3561b669109665943858393b6e3dad57b435e5",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Contour symbol for harmonic movement strategy",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "icon-direction-unresolved",
+      "filename": "Assets/Icons/chord-architect-icon-direction-unresolved.svg",
+      "role": "icon-direction-unresolved",
+      "format": "svg",
+      "logicalSize": [
+        100,
+        26
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "4f20aa0e9bcc5b416df40c826744b6899cf035a67bb8a15822a548b854a05ab5",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Contour symbol for harmonic movement strategy",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "logo-brand",
+      "filename": "Assets/Branding/chord-architect-logo-brand.svg",
+      "role": "logo-brand",
+      "format": "svg",
+      "logicalSize": [
+        180,
+        15
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "brand",
+      "sha256": "7e81c8dd9e48d3255ae88d5d167b31eb4b010863e8e43e47a4db8cdd93ca165e",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Original three-slash symbol and editable brand lettering",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "logo-product",
+      "filename": "Assets/Branding/chord-architect-logo-product.svg",
+      "role": "logo-product",
+      "format": "svg",
+      "logicalSize": [
+        382,
+        38
+      ],
+      "actualPixelSize": null,
+      "scaleFactor": null,
+      "alpha": true,
+      "componentId": "product",
+      "sha256": "0cf1886b7163964dffb787e80b6fc6d5b357e63e3ac0dfa1f31fe20aa97aa7e9",
+      "provenance": "Independently drawn procedural vector artwork based on the approved visual design; no reference pixels extracted.",
+      "material": "Two-tone italic product lettering. Uses local system typography, with fallback.",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "bg-panel-clean@3x",
+      "filename": "Assets/Backgrounds/chord-architect-bg-panel-clean@3x.png",
+      "role": "bg-panel-clean",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "actualPixelSize": [
+        2304,
+        1440
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": "panel",
+      "sha256": "cb2c0d7aa90cc9f538184165f9848440fe18683ff92fd511bf65995d793a1cab",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Composite static artwork. Contains no dynamic labels, controls, graph, or cards.",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "material-carbon@3x",
+      "filename": "Assets/Materials/chord-architect-material-carbon@3x.png",
+      "role": "material-carbon",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "actualPixelSize": [
+        2304,
+        1440
+      ],
+      "scaleFactor": 3,
+      "alpha": false,
+      "componentId": null,
+      "sha256": "ecafddb0fe07f325f7011268d4e345d66ff05e935c67d7081970d3db011c3246",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Satin black carbon composite, fine randomized grain",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "overlay-ribbon@3x",
+      "filename": "Assets/Overlays/chord-architect-overlay-ribbon@3x.png",
+      "role": "overlay-ribbon",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "actualPixelSize": [
+        2304,
+        1440
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "2cb80f5c77e8a6ca0a90329992dfd9cc990ef8989ff09539f20fb2bf56448317",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Fixed tapered acid-lime laminate and glancing edge reflection",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "display-recess@3x",
+      "filename": "Assets/Displays/chord-architect-display-recess@3x.png",
+      "role": "display-recess",
+      "format": "png",
+      "logicalSize": [
+        598,
+        217
+      ],
+      "actualPixelSize": [
+        1794,
+        651
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "742b90829fc6a31a6b3371b63ce3db2c060e5e06a626d5939e482ed2a412bf3b",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Recessed low-reflection smoked optical glass and machined edge",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "overlay-optical-glass@3x",
+      "filename": "Assets/Overlays/chord-architect-overlay-optical-glass@3x.png",
+      "role": "overlay-optical-glass",
+      "format": "png",
+      "logicalSize": [
+        598,
+        217
+      ],
+      "actualPixelSize": [
+        1794,
+        651
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "7325149a37ec0a3cb00cb8e62c9eaa5f69f71ea2725ce27d8d7f22145e6792de",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Optional fixed low-opacity reflection for the tension display",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-mood-cap@3x",
+      "filename": "Assets/Controls/Mood/chord-architect-control-mood-cap@3x.png",
+      "role": "control-mood-cap",
+      "format": "png",
+      "logicalSize": [
+        104,
+        104
+      ],
+      "actualPixelSize": [
+        312,
+        312
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": "mood",
+      "sha256": "5c68b272e60b796688030066c4bca13ada5a7c03324b98d4590bde8fd0c53d23",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Stationary anisotropic spun metal face with concentric machining",
+      "pivot": [
+        52,
+        52
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-mood-socket@3x",
+      "filename": "Assets/Controls/Mood/chord-architect-control-mood-socket@3x.png",
+      "role": "control-mood-socket",
+      "format": "png",
+      "logicalSize": [
+        128,
+        128
+      ],
+      "actualPixelSize": [
+        384,
+        384
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "31eb4376c3e3e4c03f1200380a91fd862f578e8c0e4544b721462dedb3a33f6b",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Recessed black machined socket with fixed lower bevel",
+      "pivot": [
+        64,
+        64
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-mood-pointer@3x",
+      "filename": "Assets/Controls/Mood/chord-architect-control-mood-pointer@3x.png",
+      "role": "control-mood-pointer",
+      "format": "png",
+      "logicalSize": [
+        104,
+        104
+      ],
+      "actualPixelSize": [
+        312,
+        312
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "3c7252380b7b3c9dc7504f7aac55983b12dd8078de6b8415b5bf0a22b75aee6c",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Acid-lime illuminated index. Rotate this layer alone.",
+      "pivot": [
+        52,
+        52
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Rotate only this asset around pivot; leave the cap and lighting fixed."
+    },
+    {
+      "id": "control-mood-shadow@3x",
+      "filename": "Assets/Shadows/chord-architect-control-mood-shadow@3x.png",
+      "role": "control-mood-shadow",
+      "format": "png",
+      "logicalSize": [
+        120,
+        120
+      ],
+      "actualPixelSize": [
+        360,
+        360
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "9dbdc872c2ab09fb45b95bc2dbfc7bad22985e49c2e84748aa3d4b85df7a0160",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Fixed oval contact shadow; draw before the cap",
+      "pivot": [
+        60,
+        60
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Composite behind moving asset, retain fixed orientation."
+    },
+    {
+      "id": "control-compact-cap@3x",
+      "filename": "Assets/Controls/Shared/chord-architect-control-compact-cap@3x.png",
+      "role": "control-compact-cap",
+      "format": "png",
+      "logicalSize": [
+        49,
+        49
+      ],
+      "actualPixelSize": [
+        147,
+        147
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": "key_root",
+      "sha256": "03a430c33d90adfbaa292611a08440f0cb39606ca14aa3bc75c47228497d3b7c",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Stationary anisotropic spun metal face with concentric machining",
+      "pivot": [
+        24.5,
+        24.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-compact-socket@3x",
+      "filename": "Assets/Controls/Shared/chord-architect-control-compact-socket@3x.png",
+      "role": "control-compact-socket",
+      "format": "png",
+      "logicalSize": [
+        73,
+        73
+      ],
+      "actualPixelSize": [
+        219,
+        219
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "90938c63063191c9de66456135ae6c485a60e1ed2bd0176928349aa53fa633be",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Recessed black machined socket with fixed lower bevel",
+      "pivot": [
+        36.5,
+        36.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-compact-pointer@3x",
+      "filename": "Assets/Controls/Shared/chord-architect-control-compact-pointer@3x.png",
+      "role": "control-compact-pointer",
+      "format": "png",
+      "logicalSize": [
+        49,
+        49
+      ],
+      "actualPixelSize": [
+        147,
+        147
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "2154edea8b82b853465b703980603fa9478b1f35183ee86193d322e14718674f",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Acid-lime illuminated index. Rotate this layer alone.",
+      "pivot": [
+        24.5,
+        24.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Rotate only this asset around pivot; leave the cap and lighting fixed."
+    },
+    {
+      "id": "control-compact-shadow@3x",
+      "filename": "Assets/Shadows/chord-architect-control-compact-shadow@3x.png",
+      "role": "control-compact-shadow",
+      "format": "png",
+      "logicalSize": [
+        65,
+        65
+      ],
+      "actualPixelSize": [
+        195,
+        195
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "82e5bb4e5a407858fa34d192a2d4338534113ef7f0dd7fe2d86dcf5f3b7184c8",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Fixed oval contact shadow; draw before the cap",
+      "pivot": [
+        32.5,
+        32.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Composite behind moving asset, retain fixed orientation."
+    },
+    {
+      "id": "control-tension-track@3x",
+      "filename": "Assets/Controls/Tension/chord-architect-control-tension-track@3x.png",
+      "role": "control-tension-track",
+      "format": "png",
+      "logicalSize": [
+        150,
+        21
+      ],
+      "actualPixelSize": [
+        450,
+        63
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": "tension",
+      "sha256": "fbf4e1d7b6a0acf94693373170b2ffee189d8b48108f54a4dcbec8d8f98a0eea",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Recessed black horizontal fader groove",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-tension-cap@3x",
+      "filename": "Assets/Controls/Tension/chord-architect-control-tension-cap@3x.png",
+      "role": "control-tension-cap",
+      "format": "png",
+      "logicalSize": [
+        23,
+        23
+      ],
+      "actualPixelSize": [
+        69,
+        69
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "461af4acfd83fd4be4fbcbce80a0282f57b336c623487911ef4a7c25dacd9ace",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Fixed-light cast metal fader handle",
+      "pivot": [
+        11.5,
+        11.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "button-generate-idle@3x",
+      "filename": "Assets/Buttons/chord-architect-button-generate-idle@3x.png",
+      "role": "button-generate-idle",
+      "format": "png",
+      "logicalSize": [
+        125,
+        42
+      ],
+      "actualPixelSize": [
+        375,
+        126
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": "generate",
+      "sha256": "691cc37363f437e9e70feda8f9fc86e7afd98f30bd1acf765714d73b000ebcea",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Machined backlit lime keycap",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "button-generate-pressed@3x",
+      "filename": "Assets/Buttons/chord-architect-button-generate-pressed@3x.png",
+      "role": "button-generate-pressed",
+      "format": "png",
+      "logicalSize": [
+        125,
+        42
+      ],
+      "actualPixelSize": [
+        375,
+        126
+      ],
+      "scaleFactor": 3,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "200d4fc8a128478df83f075a7dbaef177b7f385234a0319d14b451feb5a75f46",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Machined backlit lime keycap",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "bg-panel-clean@5x",
+      "filename": "Assets/Backgrounds/chord-architect-bg-panel-clean@5x.png",
+      "role": "bg-panel-clean",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "actualPixelSize": [
+        3840,
+        2400
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": "panel",
+      "sha256": "015d7a6a338e38c70430ac9ccf0dd1a58cf65cc0c7f3eb90c6151f7b08600324",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Composite static artwork. Contains no dynamic labels, controls, graph, or cards.",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "material-carbon@5x",
+      "filename": "Assets/Materials/chord-architect-material-carbon@5x.png",
+      "role": "material-carbon",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "actualPixelSize": [
+        3840,
+        2400
+      ],
+      "scaleFactor": 5,
+      "alpha": false,
+      "componentId": null,
+      "sha256": "3b0e4d459d395e067cf790bd519a33f76ab94325d4c00f4f3667f002799f6eed",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Satin black carbon composite, fine randomized grain",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "overlay-ribbon@5x",
+      "filename": "Assets/Overlays/chord-architect-overlay-ribbon@5x.png",
+      "role": "overlay-ribbon",
+      "format": "png",
+      "logicalSize": [
+        768,
+        480
+      ],
+      "actualPixelSize": [
+        3840,
+        2400
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "756daadae742834cbe174105a0009c294d75294476f2a7c5392864ffbe803a1d",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Fixed tapered acid-lime laminate and glancing edge reflection",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "display-recess@5x",
+      "filename": "Assets/Displays/chord-architect-display-recess@5x.png",
+      "role": "display-recess",
+      "format": "png",
+      "logicalSize": [
+        598,
+        217
+      ],
+      "actualPixelSize": [
+        2990,
+        1085
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "d9d2d400e91d04acd6f10f0aec1962dbf35ed401a9ba4528804c5d7591fcb551",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Recessed low-reflection smoked optical glass and machined edge",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "overlay-optical-glass@5x",
+      "filename": "Assets/Overlays/chord-architect-overlay-optical-glass@5x.png",
+      "role": "overlay-optical-glass",
+      "format": "png",
+      "logicalSize": [
+        598,
+        217
+      ],
+      "actualPixelSize": [
+        2990,
+        1085
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "285d377f4105f4ff1f755ddef5fce6cdaec95ce413daea1bf1a9f2f3ce09e189",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Optional fixed low-opacity reflection for the tension display",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-mood-cap@5x",
+      "filename": "Assets/Controls/Mood/chord-architect-control-mood-cap@5x.png",
+      "role": "control-mood-cap",
+      "format": "png",
+      "logicalSize": [
+        104,
+        104
+      ],
+      "actualPixelSize": [
+        520,
+        520
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": "mood",
+      "sha256": "0aef5728eb7b968b403faef6c5d6f886b55bf606d1d7fab075fbbeec87c8fd3a",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Stationary anisotropic spun metal face with concentric machining",
+      "pivot": [
+        52,
+        52
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-mood-socket@5x",
+      "filename": "Assets/Controls/Mood/chord-architect-control-mood-socket@5x.png",
+      "role": "control-mood-socket",
+      "format": "png",
+      "logicalSize": [
+        128,
+        128
+      ],
+      "actualPixelSize": [
+        640,
+        640
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "eb2f204ac73d155790774ddb2af3197e88aa9597f7af3bb5638d812daf65fb0e",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Recessed black machined socket with fixed lower bevel",
+      "pivot": [
+        64,
+        64
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-mood-pointer@5x",
+      "filename": "Assets/Controls/Mood/chord-architect-control-mood-pointer@5x.png",
+      "role": "control-mood-pointer",
+      "format": "png",
+      "logicalSize": [
+        104,
+        104
+      ],
+      "actualPixelSize": [
+        520,
+        520
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "9f18efd8697ce8cb39de180906fccf6039c82a37af2582277e2d6d4cf653b318",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Acid-lime illuminated index. Rotate this layer alone.",
+      "pivot": [
+        52,
+        52
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Rotate only this asset around pivot; leave the cap and lighting fixed."
+    },
+    {
+      "id": "control-mood-shadow@5x",
+      "filename": "Assets/Shadows/chord-architect-control-mood-shadow@5x.png",
+      "role": "control-mood-shadow",
+      "format": "png",
+      "logicalSize": [
+        120,
+        120
+      ],
+      "actualPixelSize": [
+        600,
+        600
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "3f12024f28e1c11c19d267213485bd736f3bacba0794aa82d8d6e79d5f690276",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Fixed oval contact shadow; draw before the cap",
+      "pivot": [
+        60,
+        60
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Composite behind moving asset, retain fixed orientation."
+    },
+    {
+      "id": "control-compact-cap@5x",
+      "filename": "Assets/Controls/Shared/chord-architect-control-compact-cap@5x.png",
+      "role": "control-compact-cap",
+      "format": "png",
+      "logicalSize": [
+        49,
+        49
+      ],
+      "actualPixelSize": [
+        245,
+        245
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": "key_root",
+      "sha256": "3ec5210296e905fe846e9965dbcd1831098757c1b2ac1b15ccc5bb443bcdff90",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Stationary anisotropic spun metal face with concentric machining",
+      "pivot": [
+        24.5,
+        24.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-compact-socket@5x",
+      "filename": "Assets/Controls/Shared/chord-architect-control-compact-socket@5x.png",
+      "role": "control-compact-socket",
+      "format": "png",
+      "logicalSize": [
+        73,
+        73
+      ],
+      "actualPixelSize": [
+        365,
+        365
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "0aadb606e5abf4096e16bb277db72dccd3d6b1591cf3784b1670bea75bd6456a",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Recessed black machined socket with fixed lower bevel",
+      "pivot": [
+        36.5,
+        36.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-compact-pointer@5x",
+      "filename": "Assets/Controls/Shared/chord-architect-control-compact-pointer@5x.png",
+      "role": "control-compact-pointer",
+      "format": "png",
+      "logicalSize": [
+        49,
+        49
+      ],
+      "actualPixelSize": [
+        245,
+        245
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "19fd7358f36f1feedefd49bc67c6c3b53b3e1c4c60971e2f88eec8a5f38d199f",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Acid-lime illuminated index. Rotate this layer alone.",
+      "pivot": [
+        24.5,
+        24.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Rotate only this asset around pivot; leave the cap and lighting fixed."
+    },
+    {
+      "id": "control-compact-shadow@5x",
+      "filename": "Assets/Shadows/chord-architect-control-compact-shadow@5x.png",
+      "role": "control-compact-shadow",
+      "format": "png",
+      "logicalSize": [
+        65,
+        65
+      ],
+      "actualPixelSize": [
+        325,
+        325
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "e44f7600deb5186015c71444813dca15cfe0b67e81d78e576f3cb4a5949c700d",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Fixed oval contact shadow; draw before the cap",
+      "pivot": [
+        32.5,
+        32.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Composite behind moving asset, retain fixed orientation."
+    },
+    {
+      "id": "control-tension-track@5x",
+      "filename": "Assets/Controls/Tension/chord-architect-control-tension-track@5x.png",
+      "role": "control-tension-track",
+      "format": "png",
+      "logicalSize": [
+        150,
+        21
+      ],
+      "actualPixelSize": [
+        750,
+        105
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": "tension",
+      "sha256": "3167942b37837f6ac40f4c99ce30e3567069327d539e56946b424876da688a64",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Recessed black horizontal fader groove",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "control-tension-cap@5x",
+      "filename": "Assets/Controls/Tension/chord-architect-control-tension-cap@5x.png",
+      "role": "control-tension-cap",
+      "format": "png",
+      "logicalSize": [
+        23,
+        23
+      ],
+      "actualPixelSize": [
+        115,
+        115
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "9416a115b30dcda88197dfb6018430977d42083829f572d167e74dd82cd5b880",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Fixed-light cast metal fader handle",
+      "pivot": [
+        11.5,
+        11.5
+      ],
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "button-generate-idle@5x",
+      "filename": "Assets/Buttons/chord-architect-button-generate-idle@5x.png",
+      "role": "button-generate-idle",
+      "format": "png",
+      "logicalSize": [
+        125,
+        42
+      ],
+      "actualPixelSize": [
+        625,
+        210
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": "generate",
+      "sha256": "2cf6fa84ab04691a3a515bba8044e183f756f25e89ca29d848d5024d56dbae15",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Machined backlit lime keycap",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    },
+    {
+      "id": "button-generate-pressed@5x",
+      "filename": "Assets/Buttons/chord-architect-button-generate-pressed@5x.png",
+      "role": "button-generate-pressed",
+      "format": "png",
+      "logicalSize": [
+        125,
+        42
+      ],
+      "actualPixelSize": [
+        625,
+        210
+      ],
+      "scaleFactor": 5,
+      "alpha": true,
+      "componentId": null,
+      "sha256": "233c02f34cc8c87fd9d100b1697478a066bf78a6a70d1616dfa8bfe05d2ce72a",
+      "provenance": "Raster output of independently drawn SVG, rendered directly at the stated output size.",
+      "material": "Machined backlit lime keycap",
+      "pivot": null,
+      "licensing": "Project-original SVG, with local system fonts only where text is used. See Licenses/NOTICES.md.",
+      "implementationNotes": "Preserve aspect ratio unless layout defines a stretchable housing. Rasterize unsupported SVG filters when targeting JUCE."
+    }
+  ]
+}

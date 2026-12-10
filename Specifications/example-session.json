@@ -1,0 +1,244 @@
+{
+  "description": "Illustrative, fixed preview fixture. No harmonic engine generated these notes.",
+  "schemaVersion": 1,
+  "engineVersion": "design-fixture-v1",
+  "seed": "0000000000000000",
+  "generationSettings": {
+    "mood": "melancholic",
+    "tension": 48,
+    "direction": "resolve",
+    "key_root": 9,
+    "scale_mode": "natural-minor",
+    "progression_len": 4,
+    "complexity": 65,
+    "voicing": "smooth"
+  },
+  "pendingSettings": {
+    "mood": "melancholic",
+    "tension": 48,
+    "direction": "resolve",
+    "key_root": 9,
+    "scale_mode": "natural-minor",
+    "progression_len": 4,
+    "complexity": 65,
+    "voicing": "smooth"
+  },
+  "tonalContext": {
+    "keyRoot": 9,
+    "scaleMode": "natural-minor"
+  },
+  "tempoBpm": 120,
+  "timeSignature": [
+    4,
+    4
+  ],
+  "totalBeats": 16,
+  "editing": {
+    "selectedSlotIds": [
+      "slot-02"
+    ],
+    "revision": 0
+  },
+  "transport": {
+    "state": "stopped",
+    "activeNotes": [],
+    "playingSlot": null
+  },
+  "slots": [
+    {
+      "id": "slot-01",
+      "symbol": "Am9",
+      "functionalLabel": "i9",
+      "root": 9,
+      "quality": "minor",
+      "extensions": [
+        "7",
+        "9"
+      ],
+      "startBeat": 0,
+      "durationBeats": 4,
+      "inversion": 0,
+      "locked": true,
+      "harmonicEstimate": 0.23,
+      "notes": [
+        {
+          "number": 45,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 52,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 55,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 59,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 60,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        }
+      ]
+    },
+    {
+      "id": "slot-02",
+      "symbol": "Fmaj7",
+      "functionalLabel": "VImaj7",
+      "root": 5,
+      "quality": "major",
+      "extensions": [
+        "maj7"
+      ],
+      "startBeat": 4,
+      "durationBeats": 4,
+      "inversion": 0,
+      "locked": false,
+      "harmonicEstimate": 0.43,
+      "notes": [
+        {
+          "number": 41,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 52,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 57,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 60,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        }
+      ]
+    },
+    {
+      "id": "slot-03",
+      "symbol": "Em7",
+      "functionalLabel": "v7",
+      "root": 4,
+      "quality": "minor",
+      "extensions": [
+        "7"
+      ],
+      "startBeat": 8,
+      "durationBeats": 4,
+      "inversion": 0,
+      "locked": false,
+      "harmonicEstimate": 0.66,
+      "notes": [
+        {
+          "number": 40,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 52,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 55,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 59,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 62,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        }
+      ]
+    },
+    {
+      "id": "slot-04",
+      "symbol": "Am7",
+      "functionalLabel": "i7",
+      "root": 9,
+      "quality": "minor",
+      "extensions": [
+        "7"
+      ],
+      "startBeat": 12,
+      "durationBeats": 4,
+      "inversion": 0,
+      "locked": false,
+      "harmonicEstimate": 0.47,
+      "notes": [
+        {
+          "number": 45,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 52,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 55,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        },
+        {
+          "number": 60,
+          "channel": 1,
+          "velocity": 85,
+          "offsetBeats": 0,
+          "durationBeats": 4
+        }
+      ]
+    }
+  ]
+}
