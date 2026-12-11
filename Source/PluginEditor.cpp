@@ -179,12 +179,12 @@ public:
         const auto presetStyle = [this](juce::Graphics& g, Box b)
         {
             draw(g, selector, b);
-            text(g, ChordArchitectProcessor::presetName(state.preset) + "  ▾", b.reduced(4, 0), 11.2f);
+            text(g, ChordArchitectProcessor::presetName(state.preset) + "  v", b.reduced(4, 0), 11.2f);
         };
         auto& presets = addButton("Presets", {548,29,181,31}, presetStyle, [this] { presetMenu(); });
         presetControl = &presets;
-        addButton("Previous preset", {522,29,28,31}, basic("‹"), [this] { changePreset(-1); });
-        addButton("Next preset", {728,29,28,31}, basic("›"), [this] { changePreset(1); });
+        addButton("Previous preset", {522,29,28,31}, basic("<"), [this] { changePreset(-1); });
+        addButton("Next preset", {728,29,28,31}, basic(">"), [this] { changePreset(1); });
         auto& moodMenu = addButton("Mood choices", {32,97,135,27}, [this](juce::Graphics& g, Box b) {
             drawChoice(g, b, chord::moods[static_cast<std::size_t>(state.pending.mood)]);
         }, [this] { choose("Mood", chord::moods, &chord::Settings::mood, moodChoice); });
@@ -208,21 +208,21 @@ public:
         voicingControl = &addButton("Voicing", {646,326,110,31}, [this](juce::Graphics& g, Box b) {
             drawChoice(g,b,chord::voicings[static_cast<std::size_t>(state.pending.voicing)]);
         }, [this] { choose("Voicing", chord::voicings, &chord::Settings::voicing, voicingControl); });
-        addButton("Play", {20,418,34,37}, basic("▶"), [this] { processor.play(); });
-        addButton("Stop", {118,418,37,37}, basic("■"), [this] { processor.stop(); });
-        addButton("Undo", {173,420,38,34}, basic("↶"), [this] { processor.undo(); });
-        addButton("Redo", {215,420,38,34}, basic("↷"), [this] { processor.redo(); });
+        addButton("Play", {20,418,34,37}, basic(">"), [this] { processor.play(); });
+        addButton("Stop", {118,418,37,37}, basic("[]"), [this] { processor.stop(); });
+        addButton("Undo", {173,420,38,34}, basic("UNDO", 8.5f), [this] { processor.undo(); });
+        addButton("Redo", {215,420,38,34}, basic("REDO", 8.5f), [this] { processor.redo(); });
         addButton("Generate", {267,415,124,42}, [this](juce::Graphics& g, Box b) {
             g.drawImage(generateKey, b);
             text(g, "GENERATE", b, 13.7f, juce::Colour(0xff101500));
         }, [this] { runGeneration(false); });
         addButton("Regenerate selected", {399,417,113,38}, basic("REGENERATE SELECTED", 9.0f), [this] { runGeneration(true); });
-        auto& drag = addButton("MIDI Drag", {525,420,101,34}, basic("⠿  MIDI DRAG", 10.1f), [this] {
+        auto& drag = addButton("MIDI Drag", {525,420,101,34}, basic("MIDI DRAG", 10.1f), [this] {
             status = "Drag this handle or use Export MIDI";
             repaint();
         });
         drag.dragAction = [this, &drag] { startDrag(drag); };
-        addButton("Export MIDI", {634,418,121,37}, basic("⇧  EXPORT MIDI", 10.8f, lime), [this] { exportMidi(); });
+        addButton("Export MIDI", {634,418,121,37}, basic("EXPORT MIDI", 10.8f, lime), [this] { exportMidi(); });
         for (int i = 0; i < 4; ++i)
         {
             cards[static_cast<std::size_t>(i)] = &addButton("Chord slot", {}, [this,i](juce::Graphics& g, Box b) { paintCard(g,b,i); },
@@ -235,8 +235,8 @@ public:
                 draw(g,state.progression.slots[static_cast<std::size_t>(index)].locked ? lockGlyph : unlockGlyph,b.reduced(3.0f));
             }, [this,i] { processor.toggleLock(firstSlot + i); });
         }
-        previousPage = &addButton("Previous chord page", {664,268,28,16}, basic("‹"), [this] { page(-1); });
-        nextPage = &addButton("Next chord page", {724,268,28,16}, basic("›"), [this] { page(1); });
+        previousPage = &addButton("Previous chord page", {664,268,28,16}, basic("<"), [this] { page(-1); });
+        nextPage = &addButton("Next chord page", {724,268,28,16}, basic(">"), [this] { page(1); });
         refresh();
     }
 
@@ -310,14 +310,14 @@ public:
             +(beats % 4 == 0 ? " bars" : " beats"),{620,81,124,18},11.7f,ivory,juce::Justification::centredRight);
         paintGraph(g);
         if (state.progression.count > 4)
-            text(g,juce::String(firstSlot+1) + "–" + juce::String(firstSlot+4)
+            text(g,juce::String(firstSlot+1) + "-" + juce::String(firstSlot+4)
                 + " / " + juce::String(state.progression.count),{683,269,51,14},8.8f,lime);
         text(g,processor.isPlaying() ? "Playing" : "Stopped",{53,418,65,37},11.3f);
         const auto& p = state.pending;
         const auto& committed = state.progression.context;
         const bool pending = std::tie(p.mood,p.tension,p.direction,p.key,p.scale,p.length,p.complexity,p.voicing)
             != std::tie(committed.mood,committed.tension,committed.direction,committed.key,committed.scale,committed.length,committed.complexity,committed.voicing);
-        const juce::String line = status.isNotEmpty() ? status : pending ? "Pending settings • press Generate to apply" : "";
+        const juce::String line = status.isNotEmpty() ? status : pending ? "Pending settings - press Generate to apply" : "";
         if (line.isNotEmpty())
             text(g,line,{200,390,550,19},10.8f,lime,juce::Justification::centredRight);
     }
@@ -388,7 +388,7 @@ private:
     void drawChoice(juce::Graphics& g, Box b, const juce::String& choice)
     {
         draw(g,selector,b);
-        text(g,choice + "  ▾",b.reduced(7,0),12.1f);
+        text(g,choice + "  v",b.reduced(7,0),12.1f);
     }
 
     juce::Rectangle<int> cardBounds(int index) const
@@ -464,7 +464,7 @@ private:
     void runGeneration(bool selectionOnly)
     {
         status = processor.generate(selectionOnly) ? "Progression ready" :
-            "Protected chord • unlock it before replacing or removing it";
+            "Protected chord - unlock it before replacing or removing it";
         refresh();
     }
 
@@ -475,10 +475,10 @@ private:
         juce::PopupMenu menu;
         menu.addItem(1,"Audition chord");
         menu.addItem(2,"Next inversion",!locked);
-        menu.addItem(3,"Duration · 1 beat",!locked);
-        menu.addItem(4,"Duration · 2 beats",!locked);
-        menu.addItem(5,"Duration · 1 bar",!locked);
-        menu.addItem(6,"Duration · 2 bars",!locked);
+        menu.addItem(3,"Duration - 1 beat",!locked);
+        menu.addItem(4,"Duration - 2 beats",!locked);
+        menu.addItem(5,"Duration - 1 bar",!locked);
+        menu.addItem(6,"Duration - 2 bars",!locked);
         const juce::Component::SafePointer<Canvas> self(this);
         menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(cards[static_cast<std::size_t>(visible)]), [self,index](int actionId) {
             if (!self || actionId == 0) return;
@@ -511,8 +511,8 @@ private:
             menu.addSubMenu(ChordArchitectProcessor::presetName(start),family);
         }
         menu.addSeparator();
-        menu.addItem(101,"Save user preset…");
-        menu.addItem(102,"Open user preset…");
+        menu.addItem(101,"Save user preset...");
+        menu.addItem(102,"Open user preset...");
         const juce::Component::SafePointer<Canvas> self(this);
         menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(presetControl),[self](int id) {
             if (!self || id == 0) return;
@@ -572,7 +572,7 @@ private:
             && juce::DragAndDropContainer::performExternalDragDropOfFiles({file.getFullPathName()},false,&source))
             status = "MIDI drag started";
         else
-            status = "Drag unavailable • use Export MIDI";
+            status = "Drag unavailable - use Export MIDI";
         repaint();
     }
 
