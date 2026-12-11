@@ -80,6 +80,8 @@ chord_asset(svg action Buttons/chord-architect-button-secondary.svg)
 juce_add_binary_data(ChordArtwork HEADER_NAME ChordArtwork.h NAMESPACE ChordArtwork SOURCES ${chord_art_files})
 set_target_properties(ChordArtwork PROPERTIES POSITION_INDEPENDENT_CODE ON)
 target_sources(ChordArchitect PRIVATE Source/PluginProcessor.cpp Source/PluginEditor.cpp)
+# UI strings contain UTF-8 glyphs; force source decoding on MSVC to prevent mojibake.
+target_compile_options(ChordArchitect PRIVATE "$<$<CXX_COMPILER_ID:MSVC>:/utf-8>")
 target_compile_definitions(ChordArchitect PUBLIC JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
 target_link_libraries(ChordArchitect PRIVATE ChordArtwork juce::juce_audio_utils
     PUBLIC juce::juce_recommended_config_flags juce::juce_recommended_warning_flags)

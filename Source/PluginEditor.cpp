@@ -34,6 +34,16 @@ void draw(juce::Graphics& g, const std::unique_ptr<juce::Drawable>& picture, Box
         picture->drawWithin(g, box, juce::RectanglePlacement::stretchToFit, 1.0f);
 }
 
+juce::String durationLabel(int beats)
+{
+    if (beats % 4 == 0)
+    {
+        const int bars = beats / 4;
+        return juce::String(bars) + (bars == 1 ? " bar" : " bars");
+    }
+    return juce::String(beats) + (beats == 1 ? " beat" : " beats");
+}
+
 class ArtworkButton final : public juce::Button
 {
 public:
@@ -415,8 +425,7 @@ private:
         text(g,function,{34,35,b.getWidth()-44,23},12.4f,ivory,juce::Justification::centredLeft);
         g.setColour(ivory.withAlpha(0.38f));
         g.drawHorizontalLine(55,10.0f,b.getWidth()-10.0f);
-        text(g,slot.beats == 4 ? juce::String("1 bar") : juce::String(slot.beats) + " beats",
-            {13,57,b.getWidth()-45,18},11.5f,ivory,juce::Justification::centredLeft);
+        text(g,durationLabel(slot.beats),{13,57,b.getWidth()-45,18},11.5f,ivory,juce::Justification::centredLeft);
         text(g,chord::notesText(slot,state.progression.context.key),{13,76,b.getWidth()-42,20},10.4f,ivory,juce::Justification::centredLeft);
     }
 
