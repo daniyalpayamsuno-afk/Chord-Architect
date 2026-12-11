@@ -57,9 +57,14 @@ jobs:
         run: |
           set -eu
           exe='build/ChordArchitect_artefacts/Release/AU/CHORD ARCHITECT.component/Contents/MacOS/CHORD ARCHITECT'
-          info="$(lipo -info "$exe" 2>&1)"
-          echo "::notice title=AU executable architectures::$info"
-          lipo -verify_arch arm64 x86_64 "$exe"
+          archs="$(lipo -archs "$exe")"
+          echo "::notice title=AU executable architectures::$archs"
+          for expected in arm64 x86_64; do
+            case " $archs " in
+              *" $expected "*) ;;
+              *) echo "::error title=Missing AU architecture::$expected not found in $archs"; exit 1 ;;
+            esac
+          done
       - name: Validate AU component plist
         run: plutil -lint 'build/ChordArchitect_artefacts/Release/AU/CHORD ARCHITECT.component/Contents/Info.plist'
       - name: Package complete AU component
