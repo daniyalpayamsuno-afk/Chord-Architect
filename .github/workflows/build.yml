@@ -42,13 +42,29 @@ jobs:
         run: cmake --build build --config Release --parallel 2 --target ChordArchitect_AU chord-model-test
       - name: Run model tests
         run: ctest --test-dir build -C Release --output-on-failure
-      - name: Package complete AU component
+      - name: Locate AU component
         run: |
-          set -e
+          set -eu
           bundle='build/ChordArchitect_artefacts/Release/AU/CHORD ARCHITECT.component'
           exe="$bundle/Contents/MacOS/CHORD ARCHITECT"
+          if [ ! -d "$bundle" ] || [ ! -f "$exe" ]; then
+            echo "AU component or executable was not found at the expected JUCE artefact path."
+            find build/ChordArchitect_artefacts/Release -maxdepth 6 -print
+            exit 1
+          fi
+          file "$exe"
+      - name: Verify universal AU executable
+        run: |
+          set -eu
+          exe='build/ChordArchitect_artefacts/Release/AU/CHORD ARCHITECT.component/Contents/MacOS/CHORD ARCHITECT'
+          lipo -info "$exe"
           lipo -verify_arch arm64 x86_64 "$exe"
-          plutil -lint "$bundle/Contents/Info.plist"
+      - name: Validate AU component plist
+        run: plutil -lint 'build/ChordArchitect_artefacts/Release/AU/CHORD ARCHITECT.component/Contents/Info.plist'
+      - name: Package complete AU component
+        run: |
+          set -eu
+          bundle='build/ChordArchitect_artefacts/Release/AU/CHORD ARCHITECT.component'
           ditto -c -k --sequesterRsrc --keepParent "$bundle" chord-architect-macos-universal-au.zip
       - uses: actions/upload-artifact@v4
         with:
