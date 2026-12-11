@@ -65,8 +65,9 @@ inline Progression initial()
 inline int totalBeats(const Progression& p)
 {
     int beats = 0;
-    for (int i = 0; i < p.count; ++i)
-        beats += p.slots[static_cast<std::size_t>(i)].beats;
+    const int count = std::clamp(p.count, 0, maxSlots);
+    for (int i = 0; i < count; ++i)
+        beats += std::clamp(p.slots[static_cast<std::size_t>(i)].beats, 0, 16);
     return beats;
 }
 
@@ -74,15 +75,22 @@ inline const char* pitchName(int note, int key)
 {
     constexpr std::array<const char*, 12> sharp { "C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B" };
     constexpr std::array<const char*, 12> flat { "C", "Db", "D", "Eb", "E", "F", "Gb", "G", "Ab", "A", "Bb", "B" };
-    const bool usesFlats = key == 1 || key == 3 || key == 5 || key == 8 || key == 10;
-    return (usesFlats ? flat : sharp)[static_cast<std::size_t>(note % 12)];
+    const bool usesFlats = key == 3 || key == 5 || key == 8 || key == 10;
+    const int pitchClass = ((note % 12) + 12) % 12;
+    return (usesFlats ? flat : sharp)[static_cast<std::size_t>(pitchClass)];
 }
 
 inline bool hasInterval(const Slot& slot, int interval)
 {
-    for (int i = 0; i < slot.noteCount; ++i)
-        if ((slot.notes[static_cast<std::size_t>(i)] - slot.root + 12) % 12 == interval)
+    const int count = std::clamp(slot.noteCount, 0, maxNotes);
+    const int root = ((slot.root % 12) + 12) % 12;
+    const int target = ((interval % 12) + 12) % 12;
+    for (int i = 0; i < count; ++i)
+    {
+        const int pitchClass = ((slot.notes[static_cast<std::size_t>(i)] % 12) + 12) % 12;
+        if ((pitchClass - root + 12) % 12 == target)
             return true;
+    }
     return false;
 }
 
@@ -114,7 +122,8 @@ inline std::string symbol(const Slot& slot, int key)
 inline std::string notesText(const Slot& slot, int key)
 {
     std::string result;
-    for (int i = 0; i < slot.noteCount; ++i)
+    const int count = std::clamp(slot.noteCount, 0, maxNotes);
+    for (int i = 0; i < count; ++i)
     {
         const auto midi = slot.notes[static_cast<std::size_t>(i)];
         if (i != 0) result += ' ';
@@ -132,8 +141,10 @@ inline float estimate(const Slot& s)
     return std::min(1.0f, (1.0f + static_cast<float>(dissonance + function)) / 9.0f);
 }
 
-inline Slot makeSlot(const Settings& settings, int degree, std::mt19937& random, const Slot* previous)
+inline Slot makeSlot(const Settings& rawSettings, int degree, std::mt19937& random, const Slot* previous)
 {
+    const auto settings = clamp(rawSettings);
+    degree = ((degree % 7) + 7) % 7;
     Slot slot;
     slot.degree = degree;
     const auto& scale = scales[static_cast<std::size_t>(settings.scale)];
@@ -169,7 +180,8 @@ inline Slot makeSlot(const Settings& settings, int degree, std::mt19937& random,
 inline bool generate(Progression& p, Settings settings, int selected = -1)
 {
     settings = clamp(settings);
-    if (selected >= p.count || (selected >= 0 && p.slots[static_cast<std::size_t>(selected)].locked))
+    if (p.count < 1 || p.count > maxSlots || selected < -1 || selected >= p.count
+        || (selected >= 0 && p.slots[static_cast<std::size_t>(selected)].locked))
         return false;
     const int count = selected < 0 ? lengths[static_cast<std::size_t>(settings.length)] : p.count;
     for (int i = count; i < p.count; ++i)
@@ -212,8 +224,12 @@ inline bool generate(Progression& p, Settings settings, int selected = -1)
 
 inline bool invert(Slot& slot)
 {
-    if (slot.locked || slot.noteCount < 2)
+    if (slot.locked || slot.noteCount < 2 || slot.noteCount > maxNotes)
         return false;
+    for (int i = 0; i < slot.noteCount; ++i)
+        if (slot.notes[static_cast<std::size_t>(i)] < 0 || slot.notes[static_cast<std::size_t>(i)] > 127
+            || (i > 0 && slot.notes[static_cast<std::size_t>(i)] <= slot.notes[static_cast<std::size_t>(i - 1)]))
+            return false;
     int first = slot.notes[0];
     const int last = slot.notes[static_cast<std::size_t>(slot.noteCount - 1)];
     while (first <= last) first += 12;
