@@ -57,7 +57,8 @@ jobs:
         run: |
           set -eu
           exe='build/ChordArchitect_artefacts/Release/AU/CHORD ARCHITECT.component/Contents/MacOS/CHORD ARCHITECT'
-          lipo -info "$exe"
+          info="$(lipo -info "$exe" 2>&1)"
+          echo "::notice title=AU executable architectures::$info"
           lipo -verify_arch arm64 x86_64 "$exe"
       - name: Validate AU component plist
         run: plutil -lint 'build/ChordArchitect_artefacts/Release/AU/CHORD ARCHITECT.component/Contents/Info.plist'
